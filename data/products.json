@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T06:00:02",
-  "count": 2732,
+  "generated_at": "2026-12-02T06:00:02",
+  "count": 2736,
   "products": [
     {
       "ref": "000001",
@@ -254,13 +254,13 @@
       "ref": "1552",
       "designation": "AGRAFES DELTA STAPLES 24/6  1552",
       "prix": 5.0,
-      "stock": 272
+      "stock": 270
     },
     {
       "ref": "1566",
       "designation": "RALONCHE INGELEC 6 PRISES 1566",
       "prix": 70.0,
-      "stock": 1
+      "stock": 0
     },
     {
       "ref": "1566N",
@@ -327,7 +327,7 @@
       "ref": "1715/1N",
       "designation": "RALONCHE INGELEC 5 PRISES 1715/1N",
       "prix": 65.0,
-      "stock": 1
+      "stock": 2
     },
     {
       "ref": "1903-4",
@@ -971,7 +971,7 @@
       "ref": "8131",
       "designation": "TAILLE-CRAYON CASBER Ref:TCR8131",
       "prix": 5.0,
-      "stock": 89
+      "stock": 88
     },
     {
       "ref": "83NN001TFE",
@@ -1220,9 +1220,9 @@
     },
     {
       "ref": "A2054",
-      "designation": "PORTE DOCUMENT A4 COMIX ZIP BAG",
+      "designation": "PORTE DOCUMENT A4 COMIX ZIP BAG A2054",
       "prix": 20.0,
-      "stock": 18
+      "stock": 17
     },
     {
       "ref": "A239",
@@ -1493,7 +1493,7 @@
       "ref": "ACE-10L",
       "designation": "EAU JAVEL ACE 10L",
       "prix": 75.0,
-      "stock": 19
+      "stock": 14
     },
     {
       "ref": "ACE-2.5L",
@@ -1757,7 +1757,7 @@
       "ref": "AGEF140",
       "designation": "AGRAFEUSE ECOLO 24/6    RF AGEF140",
       "prix": 30.0,
-      "stock": 3
+      "stock": 2
     },
     {
       "ref": "AGEF150",
@@ -1811,7 +1811,7 @@
       "ref": "AIN001",
       "designation": "CD-R ANGTE 50 700MB + POSHETTE",
       "prix": 6.0,
-      "stock": 32
+      "stock": 30
     },
     {
       "ref": "AIO-I7",
@@ -1854,6 +1854,12 @@
       "designation": "SAVON LIQUIDE ALIN MARSELLA 5L",
       "prix": 80.0,
       "stock": 1
+    },
+    {
+      "ref": "ALLO",
+      "designation": "ALLO Dégraissant 750ml",
+      "prix": 22.0,
+      "stock": 0
     },
     {
       "ref": "AM-12P",
@@ -2251,7 +2257,7 @@
       "ref": "BAB-18M",
       "designation": "BAGUETTE 18 MM  BLANC",
       "prix": 2.5,
-      "stock": 0
+      "stock": 80
     },
     {
       "ref": "BAD-GM",
@@ -2263,7 +2269,7 @@
       "ref": "BAG-4MM",
       "designation": "BAGUETTES CROWN BINDER 4 mm NOIR",
       "prix": 1.5,
-      "stock": 0
+      "stock": 40
     },
     {
       "ref": "BAHIA",
@@ -2452,7 +2458,7 @@
       "ref": "BIC-B",
       "designation": "STYLO BIC BLEU",
       "prix": 1.5,
-      "stock": 852,
+      "stock": 849,
       "image": "images/produits/bic-b.webp"
     },
     {
@@ -2492,7 +2498,7 @@
       "ref": "BIC-R",
       "designation": "STYLO BIC ROUGE",
       "prix": 1.5,
-      "stock": 568
+      "stock": 566
     },
     {
       "ref": "BIC-RV",
@@ -2504,7 +2510,7 @@
       "ref": "BIC-V",
       "designation": "STYLO BIC VERT",
       "prix": 1.5,
-      "stock": 462,
+      "stock": 460,
       "image": "images/produits/bic-v.webp"
     },
     {
@@ -2903,6 +2909,18 @@
       "stock": 0
     },
     {
+      "ref": "BR-P03",
+      "designation": "POWER BANK BR-P03 10000 mAh bruder",
+      "prix": 180.0,
+      "stock": 1
+    },
+    {
+      "ref": "BR-P04",
+      "designation": "POWER BANK BR-P04 10000 mAh bruder",
+      "prix": 210.0,
+      "stock": 1
+    },
+    {
       "ref": "BR-R3",
       "designation": "RALANGE ELEC + USB 2000MM",
       "prix": 150.0,
@@ -2915,10 +2933,16 @@
       "stock": 0
     },
     {
+      "ref": "BRW-02",
+      "designation": "POWER BANK BRW-02 20000 mAh bruder",
+      "prix": 280.0,
+      "stock": 1
+    },
+    {
       "ref": "BRW-04",
       "designation": "POWER BANK BRW-04 20000 mAh bruder",
       "prix": 300.0,
-      "stock": 2
+      "stock": 3
     },
     {
       "ref": "BS1212",
@@ -3116,7 +3140,7 @@
       "ref": "C200",
       "designation": "CHEMISE BULLE 50g  200",
       "prix": 35.0,
-      "stock": 36
+      "stock": 35
     },
     {
       "ref": "C200041380",
@@ -3188,7 +3212,7 @@
       "ref": "C250G",
       "designation": "CROWN COUVERTURE CHROMOLUX 250G",
       "prix": 80.0,
-      "stock": 14
+      "stock": 13
     },
     {
       "ref": "C250-I",
@@ -3272,7 +3296,7 @@
       "ref": "C4312",
       "designation": "CACHET  MOBI STAMPS C4312",
       "prix": 120.0,
-      "stock": 24
+      "stock": 22
     },
     {
       "ref": "C4313",
@@ -3382,7 +3406,7 @@
       "ref": "CA80",
       "designation": "CACHET STYLO POCKET 80",
       "prix": 120.0,
-      "stock": 3
+      "stock": 1
     },
     {
       "ref": "CA95014",
@@ -3442,7 +3466,7 @@
       "ref": "CAN-446",
       "designation": "CARTOUCHE CANON CL446 COULEUR",
       "prix": 230.0,
-      "stock": 2
+      "stock": 5
     },
     {
       "ref": "CAN-46",
@@ -3904,7 +3928,7 @@
       "ref": "CC-180G",
       "designation": "CHEMISE CARTONNEE COULEUR DETAIL 180g",
       "prix": 1.0,
-      "stock": 6
+      "stock": 4
     },
     {
       "ref": "CC-2008",
@@ -3916,7 +3940,7 @@
       "ref": "CC-445",
       "designation": "CARTOUCHE CANON PG-445 NOIR",
       "prix": 230.0,
-      "stock": 6,
+      "stock": 10,
       "image": "images/produits/cc-445.webp"
     },
     {
@@ -4091,7 +4115,7 @@
       "ref": "CD-700MB",
       "designation": "CD-R ANGTE 50 700MB 80MIN",
       "prix": 5.0,
-      "stock": 121
+      "stock": 116
     },
     {
       "ref": "CD90W",
@@ -4145,7 +4169,7 @@
       "ref": "CE034",
       "designation": "PAPIER HYGINIQUE GRAND TAILLE",
       "prix": 25.0,
-      "stock": 92
+      "stock": 362
     },
     {
       "ref": "CE037",
@@ -4595,7 +4619,7 @@
       "ref": "CH200",
       "designation": "CHEMISE BULLE C200 DETAIL",
       "prix": 0.5,
-      "stock": 36
+      "stock": 31
     },
     {
       "ref": "CH200W",
@@ -5064,7 +5088,7 @@
       "ref": "CN175",
       "designation": "POSTITE MULTICOULEUR 4 COULEURS 76*76  S1-3",
       "prix": 8.0,
-      "stock": 31
+      "stock": 67
     },
     {
       "ref": "CN-652",
@@ -5432,7 +5456,7 @@
       "ref": "CRB-0021",
       "designation": "CHEMISE A RABAT CARTONNEE SICLA BLEU",
       "prix": 10.0,
-      "stock": 44
+      "stock": 49
     },
     {
       "ref": "CRBC-0024",
@@ -5500,7 +5524,7 @@
       "ref": "CRO-0022",
       "designation": "CHEMISE A RABAT CARTONNEE SICLA ORANGE",
       "prix": 10.0,
-      "stock": 16
+      "stock": 21
     },
     {
       "ref": "CR-OR",
@@ -5512,13 +5536,13 @@
       "ref": "CRP-0032",
       "designation": "CHEMISE A RABAT PLASTIQUE VERT",
       "prix": 10.0,
-      "stock": 9
+      "stock": 14
     },
     {
       "ref": "CRPS-0033",
       "designation": "CHEMISE A RABAT PLASTIQUE ROUGE",
       "prix": 10.0,
-      "stock": 0
+      "stock": 5
     },
     {
       "ref": "CRR-0020",
@@ -6223,14 +6247,14 @@
     {
       "ref": "DISHD15",
       "designation": "CABLE DISPLAY TO HDMI 1.5M",
-      "prix": 80.0,
+      "prix": 100.0,
       "stock": 9
     },
     {
       "ref": "DIS-HDMI",
       "designation": "ADAPTATEUR DISPLAY TO HDMI",
       "prix": 80.0,
-      "stock": 2
+      "stock": 1
     },
     {
       "ref": "DISP-1.5M",
@@ -7227,7 +7251,7 @@
       "ref": "ENV-A5",
       "designation": "ENVELOPPES A5  KRAFT 162*229     V",
       "prix": 1.5,
-      "stock": 792
+      "stock": 781
     },
     {
       "ref": "ENV-A5P",
@@ -7281,7 +7305,7 @@
       "ref": "ENV-SF",
       "designation": "ENVELOPPE BLANCHE SF 110*220",
       "prix": 1.0,
-      "stock": 561
+      "stock": 558
     },
     {
       "ref": "ENVT-0028",
@@ -7335,7 +7359,7 @@
       "ref": "ESS-02",
       "designation": "PAPIER ESSUIE MAIN 1K",
       "prix": 45.0,
-      "stock": 12
+      "stock": -12
     },
     {
       "ref": "ESSI-300",
@@ -7768,7 +7792,7 @@
       "ref": "G22",
       "designation": "GOMME HI PRO ART°G22",
       "prix": 6.0,
-      "stock": 24
+      "stock": 23
     },
     {
       "ref": "G3410",
@@ -7817,7 +7841,7 @@
       "ref": "GAZ-229X324",
       "designation": "ENVELOPPES POCHETTE KRAFT A4 GAZELLE  229*324 mm BLANC",
       "prix": 3.0,
-      "stock": 864
+      "stock": 863
     },
     {
       "ref": "G-CF279",
@@ -9234,8 +9258,8 @@
     {
       "ref": "HS-USB-M200",
       "designation": "CLE 64GB USB CLASSIC 3.0 HIKSEMI HS-USB-M200 64G U3",
-      "prix": 120.0,
-      "stock": 11
+      "prix": 130.0,
+      "stock": 12
     },
     {
       "ref": "HS-USB-M200-128G-U",
@@ -9252,8 +9276,8 @@
     {
       "ref": "HS-USB-M200-32G",
       "designation": "Hiksemi Flash Drive 32GB USB 2.0",
-      "prix": 120.0,
-      "stock": 5
+      "prix": 110.0,
+      "stock": 6
     },
     {
       "ref": "HUB",
@@ -9464,7 +9488,7 @@
       "ref": "IP-6A",
       "designation": "CABLE IPHO TYPE-C 6A  BR-001",
       "prix": 30.0,
-      "stock": 7
+      "stock": 6
     },
     {
       "ref": "IP-C510",
@@ -9762,7 +9786,7 @@
     {
       "ref": "KGT-32GB",
       "designation": "CLE KINGSTON 32 GB USB 3.1/3.0/2.0",
-      "prix": 120.0,
+      "prix": 80.0,
       "stock": 40
     },
     {
@@ -10388,7 +10412,7 @@
       "ref": "M185",
       "designation": "LOGITECH Wireless Mouse M185 Swift Grey WER Occident Pack",
       "prix": 200.0,
-      "stock": 4,
+      "stock": 3,
       "image": "images/produits/m185.webp"
     },
     {
@@ -11322,7 +11346,7 @@
       "ref": "P-0026",
       "designation": "GOMME B20 P-0026",
       "prix": 2.0,
-      "stock": 1
+      "stock": 0
     },
     {
       "ref": "P005",
@@ -11381,8 +11405,8 @@
     {
       "ref": "P-20W",
       "designation": "POWER BANK BRW-03 10000 mAh bruder",
-      "prix": 200.0,
-      "stock": 1
+      "prix": 210.0,
+      "stock": 2
     },
     {
       "ref": "P22.5W",
@@ -11492,9 +11516,9 @@
     },
     {
       "ref": "P-A2",
-      "designation": "POWER BANK BRW-02 20000mAh 2.1A",
-      "prix": 250.0,
-      "stock": 0
+      "designation": "POWER BANK BRW-02 20000 mAh bruder",
+      "prix": 300.0,
+      "stock": 1
     },
     {
       "ref": "P-A4",
@@ -11914,7 +11938,7 @@
       "ref": "PIM-27A",
       "designation": "PIL ALKALINE BATTERY 27A 12V",
       "prix": 25.0,
-      "stock": 5
+      "stock": 3
     },
     {
       "ref": "PIO-A3",
@@ -12503,7 +12527,7 @@
       "ref": "PT-0016",
       "designation": "COUVERTURES PVC TRANSPARENT A4 EXPRESS XO-2827",
       "prix": 80.0,
-      "stock": 4
+      "stock": 3
     },
     {
       "ref": "PTB-031",
@@ -12617,7 +12641,7 @@
       "ref": "PX120300",
       "designation": "CRAYON Y-PLUS 8mm 12*12 / PX120300",
       "prix": 4.0,
-      "stock": 74
+      "stock": 72
     },
     {
       "ref": "Q8848-60001",
@@ -12673,7 +12697,7 @@
       "ref": "QL-0012",
       "designation": "QUITTANCE DE LOYER",
       "prix": 12.0,
-      "stock": 27
+      "stock": 25
     },
     {
       "ref": "R002",
@@ -12763,7 +12787,7 @@
       "ref": "R30CM",
       "designation": "REGLE 30CM CETVEL ARK",
       "prix": 5.0,
-      "stock": 13
+      "stock": 25
     },
     {
       "ref": "R32304",
@@ -12955,7 +12979,7 @@
       "ref": "RC-80X75",
       "designation": "ROULEAU DE CAISSE THERMIQUE 80x75",
       "prix": 12.0,
-      "stock": 10
+      "stock": 0
     },
     {
       "ref": "RCA-10M",
@@ -13337,7 +13361,7 @@
       "ref": "S1017BP",
       "designation": "CISEAU POUR BUREAU S1017BP",
       "prix": 30.0,
-      "stock": 0
+      "stock": 12
     },
     {
       "ref": "S108",
@@ -13704,7 +13728,7 @@
       "ref": "SAV-FC5L",
       "designation": "SAVON LIQUIDE FLEUR ORANGE CREME 5 L",
       "prix": 60.0,
-      "stock": -3
+      "stock": 7
     },
     {
       "ref": "SB-002",
@@ -13716,7 +13740,7 @@
       "ref": "SB112",
       "designation": "BLANCO TURBO SB112",
       "prix": 7.0,
-      "stock": 12
+      "stock": 11
     },
     {
       "ref": "SB-40M",
@@ -14038,7 +14062,7 @@
       "ref": "SIDI-ALI33",
       "designation": "SIDI ALI 33CL",
       "prix": 2.0,
-      "stock": 26
+      "stock": 1315
     },
     {
       "ref": "SIDI-ALII-15",
@@ -14224,7 +14248,7 @@
       "ref": "SP-250ML",
       "designation": "SCENABELLA SPRAY 250 ML",
       "prix": 50.0,
-      "stock": 8
+      "stock": 7
     },
     {
       "ref": "SP-26M",
@@ -15491,7 +15515,7 @@
       "ref": "TP-002",
       "designation": "TAPIS DE SOURIS",
       "prix": 20.0,
-      "stock": 9
+      "stock": 7
     },
     {
       "ref": "TP-2",
@@ -15528,7 +15552,7 @@
       "ref": "TRAC-50M",
       "designation": "ROULEAU PAPIER TRACEUR 90G 50M",
       "prix": 150.0,
-      "stock": 5
+      "stock": 4
     },
     {
       "ref": "TR-P",
@@ -16508,7 +16532,7 @@
       "ref": "W-D-LINK-4U",
       "designation": "W-D-LINK 4U Network Cabinet Flat-Packed Coffret informatique 4U",
       "prix": 480.0,
-      "stock": 0
+      "stock": -1
     },
     {
       "ref": "WE5",
