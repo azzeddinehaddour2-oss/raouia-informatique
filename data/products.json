@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T06:00:02",
-  "count": 2736,
+  "generated_at": "2026-12-04T06:00:02",
+  "count": 2737,
   "products": [
     {
       "ref": "000001",
@@ -163,7 +163,7 @@
       "ref": "11XMZ",
       "designation": "CHEMISE PERFOREE DETAIL",
       "prix": 1.0,
-      "stock": 72
+      "stock": 66
     },
     {
       "ref": "121212",
@@ -224,7 +224,7 @@
       "ref": "151151",
       "designation": "STYLO PERMANENT FABER CASTELL BLEU 151151",
       "prix": 15.0,
-      "stock": 7
+      "stock": 6
     },
     {
       "ref": "151515",
@@ -315,7 +315,7 @@
       "ref": "1714/1",
       "designation": "RALONCHE INGELEC 4 PRISES 1714/1 BLANC",
       "prix": 55.0,
-      "stock": 0
+      "stock": 4
     },
     {
       "ref": "1714/1-N",
@@ -1738,8 +1738,8 @@
     {
       "ref": "AG-A6",
       "designation": "Agenda for you A6",
-      "prix": 30.0,
-      "stock": 17
+      "prix": 28.0,
+      "stock": 16
     },
     {
       "ref": "AGE-11X17",
@@ -2458,7 +2458,7 @@
       "ref": "BIC-B",
       "designation": "STYLO BIC BLEU",
       "prix": 1.5,
-      "stock": 849,
+      "stock": 848,
       "image": "images/produits/bic-b.webp"
     },
     {
@@ -2510,7 +2510,7 @@
       "ref": "BIC-V",
       "designation": "STYLO BIC VERT",
       "prix": 1.5,
-      "stock": 460,
+      "stock": 459,
       "image": "images/produits/bic-v.webp"
     },
     {
@@ -2584,7 +2584,7 @@
       "ref": "BL-G2-7-B",
       "designation": "STYLO PILOT BLEU BL-G2-7-B",
       "prix": 18.0,
-      "stock": 114,
+      "stock": 113,
       "image": "images/produits/bl-g2-7-b.webp"
     },
     {
@@ -3290,13 +3290,13 @@
       "ref": "C4311",
       "designation": "CACHET  MOBI STAMPS C4311",
       "prix": 120.0,
-      "stock": 9
+      "stock": 8
     },
     {
       "ref": "C4312",
       "designation": "CACHET  MOBI STAMPS C4312",
       "prix": 120.0,
-      "stock": 22
+      "stock": 19
     },
     {
       "ref": "C4313",
@@ -3466,7 +3466,7 @@
       "ref": "CAN-446",
       "designation": "CARTOUCHE CANON CL446 COULEUR",
       "prix": 230.0,
-      "stock": 5
+      "stock": 4
     },
     {
       "ref": "CAN-46",
@@ -3928,7 +3928,7 @@
       "ref": "CC-180G",
       "designation": "CHEMISE CARTONNEE COULEUR DETAIL 180g",
       "prix": 1.0,
-      "stock": 4
+      "stock": 0
     },
     {
       "ref": "CC-2008",
@@ -3940,7 +3940,7 @@
       "ref": "CC-445",
       "designation": "CARTOUCHE CANON PG-445 NOIR",
       "prix": 230.0,
-      "stock": 10,
+      "stock": 9,
       "image": "images/produits/cc-445.webp"
     },
     {
@@ -4169,7 +4169,7 @@
       "ref": "CE034",
       "designation": "PAPIER HYGINIQUE GRAND TAILLE",
       "prix": 25.0,
-      "stock": 362
+      "stock": 326
     },
     {
       "ref": "CE037",
@@ -4619,7 +4619,7 @@
       "ref": "CH200",
       "designation": "CHEMISE BULLE C200 DETAIL",
       "prix": 0.5,
-      "stock": 31
+      "stock": 30
     },
     {
       "ref": "CH200W",
@@ -5278,7 +5278,7 @@
       "ref": "CP-96P",
       "designation": "CAHIER PIQUE 96 PAGES",
       "prix": 5.0,
-      "stock": 7
+      "stock": 6
     },
     {
       "ref": "CP-A4",
@@ -5500,7 +5500,7 @@
       "ref": "CRI-002",
       "designation": "CABLE RESEAU INGELEC 1M",
       "prix": 30.0,
-      "stock": 2
+      "stock": 1
     },
     {
       "ref": "CRJ-0019",
@@ -6764,8 +6764,8 @@
     {
       "ref": "DUR-CR2016",
       "designation": "PILLE DURACELL CR2016 PACK & BATTERY",
-      "prix": 50.0,
-      "stock": 16
+      "prix": 35.0,
+      "stock": 14
     },
     {
       "ref": "DUR-CR2032",
@@ -7161,13 +7161,13 @@
       "ref": "ENV-21V",
       "designation": "ENVELOPPES KRAFT JAUNE 21V MINI",
       "prix": 0.5,
-      "stock": 1992
+      "stock": 1492
     },
     {
       "ref": "ENV-229/324",
       "designation": "ENVELOPPES KRAFT POCHETTES 229*324 MM A4",
       "prix": 3.0,
-      "stock": 247
+      "stock": 246
     },
     {
       "ref": "ENV-25",
@@ -8440,25 +8440,25 @@
       "ref": "HI2019-B",
       "designation": "STYLO HI-PRO HI2019 BLEU",
       "prix": 10.0,
-      "stock": -32
+      "stock": 17
     },
     {
       "ref": "HI2019N",
       "designation": "STYLO HI-PRO HI2019 NOIR",
       "prix": 10.0,
-      "stock": 164
+      "stock": 162
     },
     {
       "ref": "HI2019R",
       "designation": "STYLO HI2019 ROUGE",
       "prix": 10.0,
-      "stock": 20
+      "stock": 19
     },
     {
       "ref": "HI2019V",
       "designation": "STYLO HI2019 VERT",
       "prix": 10.0,
-      "stock": 20
+      "stock": 19
     },
     {
       "ref": "HI-23-17",
@@ -9239,7 +9239,7 @@
       "ref": "HS-E307C-128G",
       "designation": "CLE 128GB USB DUAL 3.2 HIKSEMI HS-E307C 128G U3",
       "prix": 200.0,
-      "stock": 5
+      "stock": 4
     },
     {
       "ref": "HS-HUB-MD202",
@@ -10764,7 +10764,7 @@
       "ref": "MONAMI-B",
       "designation": "STYLO MONAMI BLEU CIEL",
       "prix": 2.0,
-      "stock": 28
+      "stock": 27
     },
     {
       "ref": "MONAMI-M",
@@ -11352,7 +11352,7 @@
       "ref": "P005",
       "designation": "PORTE STYLO",
       "prix": 20.0,
-      "stock": 5
+      "stock": 4
     },
     {
       "ref": "P1000",
@@ -11376,7 +11376,7 @@
       "ref": "P-160G",
       "designation": "RAMETTE PAPIER REY A4 160 G",
       "prix": 90.0,
-      "stock": 1
+      "stock": 0
     },
     {
       "ref": "P-16G",
@@ -11974,6 +11974,12 @@
       "ref": "PLA05",
       "designation": "PLATEAU AMOUD",
       "prix": 350.0,
+      "stock": 0
+    },
+    {
+      "ref": "PLA-A3",
+      "designation": "PLAQUETTE COMMERCIALE  AL OMRANE A3",
+      "prix": 0.0,
       "stock": 0
     },
     {
@@ -12787,7 +12793,7 @@
       "ref": "R30CM",
       "designation": "REGLE 30CM CETVEL ARK",
       "prix": 5.0,
-      "stock": 25
+      "stock": 24
     },
     {
       "ref": "R32304",
@@ -13325,7 +13331,7 @@
       "ref": "S.770B",
       "designation": "STYLO SMART 0.7MM 770 BLEU",
       "prix": 2.0,
-      "stock": 881
+      "stock": 880
     },
     {
       "ref": "S0050",
@@ -14062,7 +14068,7 @@
       "ref": "SIDI-ALI33",
       "designation": "SIDI ALI 33CL",
       "prix": 2.0,
-      "stock": 1315
+      "stock": 1265
     },
     {
       "ref": "SIDI-ALII-15",
@@ -14188,7 +14194,7 @@
       "ref": "SP-1.5M",
       "designation": "CABLE IMPRIMANTE HIGH SPEED 1,5M",
       "prix": 30.0,
-      "stock": 5
+      "stock": 4
     },
     {
       "ref": "SP-10M",
@@ -14611,7 +14617,7 @@
       "ref": "T40",
       "designation": "CACHET AUTOMATIQUE KASEM N°13 --200PCS/CTN",
       "prix": 120.0,
-      "stock": 30
+      "stock": 26
     },
     {
       "ref": "T480S-I7",
@@ -15552,7 +15558,7 @@
       "ref": "TRAC-50M",
       "designation": "ROULEAU PAPIER TRACEUR 90G 50M",
       "prix": 150.0,
-      "stock": 4
+      "stock": 1
     },
     {
       "ref": "TR-P",
@@ -16110,7 +16116,7 @@
       "ref": "W-2030",
       "designation": "TONER NWC HP W2030A 415A BLACK",
       "prix": 320.0,
-      "stock": 0
+      "stock": 1
     },
     {
       "ref": "W2030A",
@@ -16436,7 +16442,7 @@
       "ref": "W-CF217",
       "designation": "TONER WORLD CF217A NOIR",
       "prix": 180.0,
-      "stock": 5
+      "stock": 4
     },
     {
       "ref": "W-CF310",
@@ -16673,7 +16679,7 @@
       "ref": "XO-2353",
       "designation": "SCOTCH BUREAU MOYEN EXPRESS XO-2353",
       "prix": 4.0,
-      "stock": 24
+      "stock": 23
     },
     {
       "ref": "XO-3329",
