@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T06:00:02",
-  "count": 2737,
+  "generated_at": "2026-12-06T06:00:02",
+  "count": 2740,
   "products": [
     {
       "ref": "000001",
@@ -358,7 +358,7 @@
       "ref": "2000N",
       "designation": "MARQUEUR BIC PERMANENT 2000 NOIR",
       "prix": 10.0,
-      "stock": 55,
+      "stock": 54,
       "image": "images/produits/2000n.webp"
     },
     {
@@ -1283,7 +1283,7 @@
       "ref": "A3-M",
       "designation": "RAMETTE PAPIER MISTRO A3 80G",
       "prix": 120.0,
-      "stock": 0
+      "stock": 9
     },
     {
       "ref": "A3-NAV",
@@ -1604,6 +1604,12 @@
       "stock": 0
     },
     {
+      "ref": "ADH-05",
+      "designation": "Impression et pose d’adhésif sur support existant",
+      "prix": 0.0,
+      "stock": 0
+    },
+    {
       "ref": "ADH-A4",
       "designation": "ETIQUETTE ADHESIVE A4 MULTI USAGES 100 PIECES 105*148",
       "prix": 120.0,
@@ -1811,7 +1817,7 @@
       "ref": "AIN001",
       "designation": "CD-R ANGTE 50 700MB + POSHETTE",
       "prix": 6.0,
-      "stock": 30
+      "stock": 29
     },
     {
       "ref": "AIO-I7",
@@ -2852,7 +2858,7 @@
       "ref": "BR-AC-024-025",
       "designation": "ADAPTER BRUDER 25W TYPE C-USB BR-AC-024/025",
       "prix": 50.0,
-      "stock": 21
+      "stock": 20
     },
     {
       "ref": "BRC02",
@@ -2888,7 +2894,7 @@
       "ref": "BR-M01",
       "designation": "DATA CABLE USB IPHON BR-M01 3.1A",
       "prix": 20.0,
-      "stock": 10
+      "stock": 9
     },
     {
       "ref": "BRO167",
@@ -3236,7 +3242,7 @@
       "ref": "C-2X1.5",
       "designation": "CABLE ELECTRIQUE 2*1,5",
       "prix": 8.0,
-      "stock": 1157
+      "stock": 1052
     },
     {
       "ref": "C300G",
@@ -3281,6 +3287,12 @@
       "stock": 0
     },
     {
+      "ref": "C368",
+      "designation": "Konica Minolta bizhub C368 NOIR",
+      "prix": 10500.0,
+      "stock": 0
+    },
+    {
       "ref": "C368-C308",
       "designation": "Corona Roller 368/C308",
       "prix": 250.0,
@@ -3302,7 +3314,7 @@
       "ref": "C4313",
       "designation": "CACHET  MOBI STAMPS C4313",
       "prix": 120.0,
-      "stock": 10
+      "stock": 8
     },
     {
       "ref": "C450P",
@@ -3928,7 +3940,7 @@
       "ref": "CC-180G",
       "designation": "CHEMISE CARTONNEE COULEUR DETAIL 180g",
       "prix": 1.0,
-      "stock": 0
+      "stock": 4
     },
     {
       "ref": "CC-2008",
@@ -4619,7 +4631,7 @@
       "ref": "CH200",
       "designation": "CHEMISE BULLE C200 DETAIL",
       "prix": 0.5,
-      "stock": 30
+      "stock": 25
     },
     {
       "ref": "CH200W",
@@ -5788,7 +5800,7 @@
       "ref": "C-USB",
       "designation": "CLAVIER USB ORIGINAL",
       "prix": 80.0,
-      "stock": 11
+      "stock": 10
     },
     {
       "ref": "CV-240G",
@@ -7173,7 +7185,7 @@
       "ref": "ENV-25",
       "designation": "ENVELOPPES POCHETTE A4  250*324 mm V",
       "prix": 2.0,
-      "stock": 245
+      "stock": 244
     },
     {
       "ref": "ENV-25/35",
@@ -7305,7 +7317,7 @@
       "ref": "ENV-SF",
       "designation": "ENVELOPPE BLANCHE SF 110*220",
       "prix": 1.0,
-      "stock": 558
+      "stock": 557
     },
     {
       "ref": "ENVT-0028",
@@ -8229,7 +8241,7 @@
       "ref": "HDD-6T",
       "designation": "WESTERN DIGITAL Disque dur interne (HDD) 3.5\" 6To, Purple",
       "prix": 2500.0,
-      "stock": 0
+      "stock": 1
     },
     {
       "ref": "HDM-10M",
@@ -9307,7 +9319,7 @@
       "ref": "IAM",
       "designation": "CARTE SIM IAM",
       "prix": 20.0,
-      "stock": 242
+      "stock": 241
     },
     {
       "ref": "IAN-480148",
@@ -11099,7 +11111,7 @@
       "ref": "NEX-CAT6",
       "designation": "NEXANS BOBINE CABLE INFORMATIQUE CAT6 ORANGE 500M",
       "prix": 7.5,
-      "stock": -248
+      "stock": 532
     },
     {
       "ref": "NGF008",
@@ -11154,7 +11166,7 @@
       "ref": "NOT-A5",
       "designation": "NOTEBOOK COUVERTURE CUIRE",
       "prix": 75.0,
-      "stock": 2
+      "stock": 1
     },
     {
       "ref": "NOTE-A5",
@@ -11980,6 +11992,12 @@
       "ref": "PLA-A3",
       "designation": "PLAQUETTE COMMERCIALE  AL OMRANE A3",
       "prix": 0.0,
+      "stock": 0
+    },
+    {
+      "ref": "PL-FT1X040",
+      "designation": "Plaque FT 1*0.40 m impression sur vinyle mat avec forex 5 mm",
+      "prix": 250.0,
       "stock": 0
     },
     {
@@ -14068,7 +14086,7 @@
       "ref": "SIDI-ALI33",
       "designation": "SIDI ALI 33CL",
       "prix": 2.0,
-      "stock": 1265
+      "stock": 1264
     },
     {
       "ref": "SIDI-ALII-15",
@@ -14890,7 +14908,7 @@
       "ref": "TC-C34XP",
       "designation": "TC-C34XP Spec:W/E/Y/2.8mm/V4.0 6MP Fixed Color Maker Turret Camera",
       "prix": 650.0,
-      "stock": 2
+      "stock": -5
     },
     {
       "ref": "TC-C35KS",
@@ -14927,7 +14945,7 @@
       "ref": "TC-C36XN",
       "designation": "Tiandy TC-C36XN 2ENA-28 Camera 6MP Fixed Color Maker Turret",
       "prix": 700.0,
-      "stock": 3
+      "stock": -3
     },
     {
       "ref": "T-CF230A",
@@ -14951,7 +14969,7 @@
       "ref": "TC-P3S010",
       "designation": "TIANDY SWITCH PoE TC-P3S010",
       "prix": 430.0,
-      "stock": 2
+      "stock": -1
     },
     {
       "ref": "TC-P3S06",
@@ -15558,7 +15576,7 @@
       "ref": "TRAC-50M",
       "designation": "ROULEAU PAPIER TRACEUR 90G 50M",
       "prix": 150.0,
-      "stock": 1
+      "stock": 0
     },
     {
       "ref": "TR-P",
@@ -16538,7 +16556,7 @@
       "ref": "W-D-LINK-4U",
       "designation": "W-D-LINK 4U Network Cabinet Flat-Packed Coffret informatique 4U",
       "prix": 480.0,
-      "stock": -1
+      "stock": 0
     },
     {
       "ref": "WE5",
@@ -16655,7 +16673,7 @@
       "ref": "XMAN365",
       "designation": "ECOTEUR BLO XMAN 365",
       "prix": 80.0,
-      "stock": 2
+      "stock": 1
     },
     {
       "ref": "X-MAX",
