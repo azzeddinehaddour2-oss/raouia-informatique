@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T06:00:02",
-  "count": 2740,
+  "generated_at": "2026-12-08T06:00:02",
+  "count": 2743,
   "products": [
     {
       "ref": "000001",
@@ -2464,7 +2464,7 @@
       "ref": "BIC-B",
       "designation": "STYLO BIC BLEU",
       "prix": 1.5,
-      "stock": 848,
+      "stock": 845,
       "image": "images/produits/bic-b.webp"
     },
     {
@@ -2629,7 +2629,7 @@
       "ref": "BLOC-13.5X21",
       "designation": "BLOC NOTE A5 13.5X21 5/5 200P 60G",
       "prix": 18.0,
-      "stock": 5
+      "stock": 3
     },
     {
       "ref": "BLOC-2025",
@@ -2840,7 +2840,7 @@
       "ref": "BR-03",
       "designation": "CABLE USB TYPE-C BRUDER BR-03",
       "prix": 25.0,
-      "stock": 19
+      "stock": 18
     },
     {
       "ref": "BR07",
@@ -3308,7 +3308,7 @@
       "ref": "C4312",
       "designation": "CACHET  MOBI STAMPS C4312",
       "prix": 120.0,
-      "stock": 19
+      "stock": 18
     },
     {
       "ref": "C4313",
@@ -4175,19 +4175,19 @@
       "ref": "CE033",
       "designation": "PAPIER EN ZIG ZAG",
       "prix": 27.0,
-      "stock": 20
+      "stock": -20
     },
     {
       "ref": "CE034",
       "designation": "PAPIER HYGINIQUE GRAND TAILLE",
       "prix": 25.0,
-      "stock": 326
+      "stock": 290
     },
     {
       "ref": "CE037",
       "designation": "PAQUET AIN ATLAS 12P",
       "prix": 30.0,
-      "stock": -10
+      "stock": 20
     },
     {
       "ref": "CE038",
@@ -4199,7 +4199,7 @@
       "ref": "CE048",
       "designation": "SAVON 5  LITRES",
       "prix": 90.0,
-      "stock": 0
+      "stock": 15
     },
     {
       "ref": "CE049",
@@ -4289,7 +4289,7 @@
       "ref": "CEC025",
       "designation": "Chemise à rabat  Cartonne",
       "prix": 9.8,
-      "stock": 0
+      "stock": 8
     },
     {
       "ref": "CEC027",
@@ -4301,7 +4301,7 @@
       "ref": "CEC041",
       "designation": "Crono classeur sicla 2 caneau",
       "prix": 32.0,
-      "stock": 10
+      "stock": -15
     },
     {
       "ref": "CEC049",
@@ -7185,7 +7185,7 @@
       "ref": "ENV-25",
       "designation": "ENVELOPPES POCHETTE A4  250*324 mm V",
       "prix": 2.0,
-      "stock": 244
+      "stock": 242
     },
     {
       "ref": "ENV-25/35",
@@ -9251,7 +9251,7 @@
       "ref": "HS-E307C-128G",
       "designation": "CLE 128GB USB DUAL 3.2 HIKSEMI HS-E307C 128G U3",
       "prix": 200.0,
-      "stock": 4
+      "stock": 3
     },
     {
       "ref": "HS-HUB-MD202",
@@ -9277,7 +9277,7 @@
       "ref": "HS-USB-M200-128G-U",
       "designation": "CLE Hiksemi Flash Drive 128GB USB 3.0",
       "prix": 180.0,
-      "stock": 5
+      "stock": 4
     },
     {
       "ref": "HS-USB-M200-16G",
@@ -9799,7 +9799,7 @@
       "ref": "KGT-32GB",
       "designation": "CLE KINGSTON 32 GB USB 3.1/3.0/2.0",
       "prix": 80.0,
-      "stock": 40
+      "stock": 39
     },
     {
       "ref": "KGT-64GB",
@@ -10063,6 +10063,12 @@
       "stock": 5
     },
     {
+      "ref": "LEN-14700",
+      "designation": "Lenovo Neo 50t Gen 5 Tower Desktop - i7-14700 8GB 512GB SSD Black",
+      "prix": 10185.0,
+      "stock": 0
+    },
+    {
       "ref": "LEN-27U",
       "designation": "LENOVO Moniteur Legion 27U-10 27'' 24 Mois",
       "prix": 3050.0,
@@ -10196,7 +10202,7 @@
       "ref": "LOGT-M171",
       "designation": "SOURIS SANS FIL LOGITECH M171",
       "prix": 200.0,
-      "stock": 13,
+      "stock": 12,
       "image": "images/produits/logt-m171.webp"
     },
     {
@@ -11980,7 +11986,7 @@
       "ref": "PL-306-PD",
       "designation": "CABLE TYPE-C IPHONE  PLUSTAR PL-306 PD",
       "prix": 30.0,
-      "stock": 15
+      "stock": 14
     },
     {
       "ref": "PLA05",
@@ -12880,6 +12886,12 @@
       "stock": 0
     },
     {
+      "ref": "R7-7730U",
+      "designation": "HP 15 AMD R7-7730U (Copilot) 15,6\"FHD 16Go 512Go SSD W11H",
+      "prix": 12852.0,
+      "stock": 0
+    },
+    {
       "ref": "R-841256",
       "designation": "Toner Original Marque RICOH 841256 - Yellow",
       "prix": 800.0,
@@ -13447,6 +13459,12 @@
       "ref": "S23",
       "designation": "POWER BANK 10000mAh LEEMOA 22.5W+PD20W",
       "prix": 180.0,
+      "stock": 0
+    },
+    {
+      "ref": "S24I-30",
+      "designation": "Lenovo S24i-30 Monitor 23.8\" FHD LED Black",
+      "prix": 1316.7,
       "stock": 0
     },
     {
@@ -14086,7 +14104,7 @@
       "ref": "SIDI-ALI33",
       "designation": "SIDI ALI 33CL",
       "prix": 2.0,
-      "stock": 1264
+      "stock": 1263
     },
     {
       "ref": "SIDI-ALII-15",
@@ -15637,7 +15655,7 @@
       "ref": "TYP-33W",
       "designation": "ADAPTER-DATA CABLE 33W XIAOMI TYPE C",
       "prix": 120.0,
-      "stock": 15
+      "stock": 14
     },
     {
       "ref": "TYP-C",
@@ -16721,7 +16739,7 @@
       "ref": "XO-4487",
       "designation": "CHEMISE PERFORE EXPRESS 40MIC XO-4487",
       "prix": 70.0,
-      "stock": 5
+      "stock": 4
     },
     {
       "ref": "XO-4494",
