@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:00:02",
+  "generated_at": "2026-12-10T06:00:02",
   "count": 2743,
   "products": [
     {
@@ -812,7 +812,7 @@
       "ref": "60V",
       "designation": "PORTE DOCUMENT 60 VUES",
       "prix": 25.0,
-      "stock": 8
+      "stock": 7
     },
     {
       "ref": "6128",
@@ -2125,7 +2125,7 @@
       "ref": "B-12CM",
       "designation": "BOITE ARCHIVE PLASTIQUE 12 CM",
       "prix": 50.0,
-      "stock": 38
+      "stock": 32
     },
     {
       "ref": "B-135",
@@ -2385,7 +2385,7 @@
       "ref": "BC-90X90",
       "designation": "BLOC CUBE 5 COULEURS 90x90",
       "prix": 22.0,
-      "stock": 8
+      "stock": 7
     },
     {
       "ref": "BC-A4",
@@ -2696,7 +2696,7 @@
       "ref": "BN-1521",
       "designation": "BLOC NOTE A5 15*21 5/5 100P 13521",
       "prix": 12.0,
-      "stock": 64
+      "stock": 55
     },
     {
       "ref": "BNC",
@@ -3218,7 +3218,7 @@
       "ref": "C250G",
       "designation": "CROWN COUVERTURE CHROMOLUX 250G",
       "prix": 80.0,
-      "stock": 13
+      "stock": 12
     },
     {
       "ref": "C250-I",
@@ -3368,7 +3368,7 @@
       "ref": "C-96P",
       "designation": "CAHIER PIQUE 96 PAGES A4 21x29.7 Study Buddy",
       "prix": 10.0,
-      "stock": 32
+      "stock": 31
     },
     {
       "ref": "C-9713",
@@ -4187,13 +4187,13 @@
       "ref": "CE037",
       "designation": "PAQUET AIN ATLAS 12P",
       "prix": 30.0,
-      "stock": 20
+      "stock": 10
     },
     {
       "ref": "CE038",
       "designation": "PLATEAU GATAUX AMOUD",
       "prix": 350.0,
-      "stock": -20
+      "stock": -4
     },
     {
       "ref": "CE048",
@@ -4351,7 +4351,7 @@
       "ref": "CEC107",
       "designation": "Toner HP 05A Black Original LaserJet CE505A",
       "prix": 1385.0,
-      "stock": 5,
+      "stock": 2,
       "image": "images/produits/cec107.webp"
     },
     {
@@ -4364,7 +4364,7 @@
       "ref": "CEC112",
       "designation": "Toner Original LaserJe 410 A / 207A/ 415A/ 203A B/Y/M/C",
       "prix": 1750.0,
-      "stock": 13
+      "stock": 8
     },
     {
       "ref": "CEC114",
@@ -5290,7 +5290,7 @@
       "ref": "CP-96P",
       "designation": "CAHIER PIQUE 96 PAGES",
       "prix": 5.0,
-      "stock": 6
+      "stock": 5
     },
     {
       "ref": "CP-A4",
@@ -6028,7 +6028,7 @@
       "ref": "DAT-D4",
       "designation": "DATEUR BOSTON FRANCAIS D4",
       "prix": 12.0,
-      "stock": 11
+      "stock": 10
     },
     {
       "ref": "DB-001",
@@ -6783,7 +6783,7 @@
       "ref": "DUR-CR2032",
       "designation": "PILLE DURACELL CR2032 PACK & BATTERY",
       "prix": 40.0,
-      "stock": 6
+      "stock": 5
     },
     {
       "ref": "D-USB3",
@@ -6807,7 +6807,7 @@
       "ref": "DVD",
       "designation": "DVD-R 16X + POSHETTE",
       "prix": 10.0,
-      "stock": 34
+      "stock": 33
     },
     {
       "ref": "DVD-85",
@@ -7155,7 +7155,7 @@
       "ref": "EN-M5",
       "designation": "ENSEMBLE SET  METAL CROWN  5 PCS REF:3578T",
       "prix": 170.0,
-      "stock": 6
+      "stock": 5
     },
     {
       "ref": "ENT",
@@ -8247,7 +8247,7 @@
       "ref": "HDM-10M",
       "designation": "CABLE HDMI 10M 4K HDTV PREMIUM",
       "prix": 140.0,
-      "stock": 1,
+      "stock": 0,
       "image": "images/illustrations/cable-hdmi.webp",
       "illustration": true
     },
@@ -8549,7 +8549,7 @@
       "ref": "HL-06",
       "designation": "SUPIRT TELE HL-06 /05",
       "prix": 60.0,
-      "stock": 6
+      "stock": 5
     },
     {
       "ref": "HL8206",
@@ -9277,7 +9277,7 @@
       "ref": "HS-USB-M200-128G-U",
       "designation": "CLE Hiksemi Flash Drive 128GB USB 3.0",
       "prix": 180.0,
-      "stock": 4
+      "stock": 3
     },
     {
       "ref": "HS-USB-M200-16G",
@@ -10694,7 +10694,7 @@
       "ref": "MI035-5",
       "designation": "ENCRE A TAMPONS STAMP PAD BLEU MI035-5",
       "prix": 15.0,
-      "stock": 13
+      "stock": 12
     },
     {
       "ref": "MI145-1",
@@ -13782,7 +13782,7 @@
       "ref": "SB112",
       "designation": "BLANCO TURBO SB112",
       "prix": 7.0,
-      "stock": 11
+      "stock": 10
     },
     {
       "ref": "SB-40M",
@@ -14080,7 +14080,7 @@
       "ref": "SICLA-VT",
       "designation": "CLASSEUR  SICLA VERT",
       "prix": 28.0,
-      "stock": 24
+      "stock": 15
     },
     {
       "ref": "SIDI_ALI-50CL",
@@ -14104,7 +14104,7 @@
       "ref": "SIDI-ALI33",
       "designation": "SIDI ALI 33CL",
       "prix": 2.0,
-      "stock": 1263
+      "stock": 1140
     },
     {
       "ref": "SIDI-ALII-15",
@@ -14871,7 +14871,7 @@
       "ref": "TB-GX33",
       "designation": "TROMBONNES EN COULER BOSTON 100 PCS GX33",
       "prix": 7.0,
-      "stock": 79
+      "stock": 78
     },
     {
       "ref": "T-BLEU",
@@ -15764,7 +15764,7 @@
       "ref": "UHU-8",
       "designation": "UHU STIC 8,2G",
       "prix": 8.0,
-      "stock": 115
+      "stock": 114
     },
     {
       "ref": "UHU-80",
@@ -16805,7 +16805,7 @@
       "ref": "YX-991ES",
       "designation": "CALCULATRICE SCIENTIFIC YOUX YX-991ES PLUS",
       "prix": 90.0,
-      "stock": 3
+      "stock": 2
     },
     {
       "ref": "Z009",
