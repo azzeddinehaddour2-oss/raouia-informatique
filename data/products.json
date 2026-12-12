@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:00:02",
+  "generated_at": "2026-12-12T06:00:02",
   "count": 2743,
   "products": [
     {
@@ -163,7 +163,7 @@
       "ref": "11XMZ",
       "designation": "CHEMISE PERFOREE DETAIL",
       "prix": 1.0,
-      "stock": 66
+      "stock": 65
     },
     {
       "ref": "121212",
@@ -254,7 +254,7 @@
       "ref": "1552",
       "designation": "AGRAFES DELTA STAPLES 24/6  1552",
       "prix": 5.0,
-      "stock": 270
+      "stock": 247
     },
     {
       "ref": "1566",
@@ -495,7 +495,7 @@
       "ref": "2537",
       "designation": "BLOC CUBE MEMORY 4 COULEURS 76*76",
       "prix": 25.0,
-      "stock": 8
+      "stock": 7
     },
     {
       "ref": "2587",
@@ -844,7 +844,7 @@
       "ref": "6608",
       "designation": "FLUORESCENT JAUNE MEMORY- 6608",
       "prix": 10.0,
-      "stock": 49
+      "stock": 19
     },
     {
       "ref": "6638-4",
@@ -1763,7 +1763,7 @@
       "ref": "AGEF140",
       "designation": "AGRAFEUSE ECOLO 24/6    RF AGEF140",
       "prix": 30.0,
-      "stock": 2
+      "stock": 1
     },
     {
       "ref": "AGEF150",
@@ -2161,7 +2161,7 @@
       "ref": "B3022",
       "designation": "AGRAFEUSE COMIX 24/6 96PS B3022",
       "prix": 90.0,
-      "stock": 25
+      "stock": 15
     },
     {
       "ref": "B3058",
@@ -2464,7 +2464,7 @@
       "ref": "BIC-B",
       "designation": "STYLO BIC BLEU",
       "prix": 1.5,
-      "stock": 845,
+      "stock": 841,
       "image": "images/produits/bic-b.webp"
     },
     {
@@ -2497,14 +2497,14 @@
       "ref": "BIC-N",
       "designation": "STYLO BIC NOIR",
       "prix": 1.5,
-      "stock": 207,
+      "stock": 157,
       "image": "images/produits/bic-n.webp"
     },
     {
       "ref": "BIC-R",
       "designation": "STYLO BIC ROUGE",
       "prix": 1.5,
-      "stock": 566
+      "stock": 516
     },
     {
       "ref": "BIC-RV",
@@ -2516,7 +2516,7 @@
       "ref": "BIC-V",
       "designation": "STYLO BIC VERT",
       "prix": 1.5,
-      "stock": 459,
+      "stock": 409,
       "image": "images/produits/bic-v.webp"
     },
     {
@@ -2629,7 +2629,7 @@
       "ref": "BLOC-13.5X21",
       "designation": "BLOC NOTE A5 13.5X21 5/5 200P 60G",
       "prix": 18.0,
-      "stock": 3
+      "stock": -17
     },
     {
       "ref": "BLOC-2025",
@@ -2792,7 +2792,7 @@
       "ref": "BP-760",
       "designation": "PORTE BLOC A PINCE 760 PLASTIQUE",
       "prix": 25.0,
-      "stock": 1
+      "stock": -3
     },
     {
       "ref": "B-PA6",
@@ -2954,7 +2954,7 @@
       "ref": "BS1212",
       "designation": "AGRAFEUSE A PINCE BOSTON 24/6  BS1212",
       "prix": 70.0,
-      "stock": -1
+      "stock": 3
     },
     {
       "ref": "BS2419",
@@ -3104,7 +3104,7 @@
       "ref": "C180B",
       "designation": "CHEMISE CARTONNEE BLEU 180g",
       "prix": 80.0,
-      "stock": 5
+      "stock": 3
     },
     {
       "ref": "C-180G",
@@ -3146,7 +3146,7 @@
       "ref": "C200",
       "designation": "CHEMISE BULLE 50g  200",
       "prix": 35.0,
-      "stock": 35
+      "stock": 29
     },
     {
       "ref": "C200041380",
@@ -3898,7 +3898,7 @@
       "ref": "CB-50G",
       "designation": "CHEMISE BULLE ROSE MED PAPER 21*31 50g  500 FEUILLES",
       "prix": 50.0,
-      "stock": 7
+      "stock": 6
     },
     {
       "ref": "CB-C20050",
@@ -4779,7 +4779,7 @@
       "ref": "CHP23",
       "designation": "CHEMISE A RABAT PLASTIQUE NOIR",
       "prix": 10.0,
-      "stock": 2
+      "stock": 1
     },
     {
       "ref": "CHP-9020",
@@ -5100,7 +5100,7 @@
       "ref": "CN175",
       "designation": "POSTITE MULTICOULEUR 4 COULEURS 76*76  S1-3",
       "prix": 8.0,
-      "stock": 67
+      "stock": 65
     },
     {
       "ref": "CN-652",
@@ -5536,7 +5536,7 @@
       "ref": "CRO-0022",
       "designation": "CHEMISE A RABAT CARTONNEE SICLA ORANGE",
       "prix": 10.0,
-      "stock": 21
+      "stock": 20
     },
     {
       "ref": "CR-OR",
@@ -6777,7 +6777,7 @@
       "ref": "DUR-CR2016",
       "designation": "PILLE DURACELL CR2016 PACK & BATTERY",
       "prix": 35.0,
-      "stock": 14
+      "stock": 12
     },
     {
       "ref": "DUR-CR2032",
@@ -7419,7 +7419,7 @@
       "ref": "ETC-E030R",
       "designation": "ENCRE A TAMPONS CROWN ROUGE E030R",
       "prix": 15.0,
-      "stock": 5
+      "stock": 3
     },
     {
       "ref": "ETIQ-10",
@@ -8042,7 +8042,7 @@
       "ref": "GOM402",
       "designation": "GOMME BLANCHE FOR STUDENT GOM402",
       "prix": 3.0,
-      "stock": 95
+      "stock": 74
     },
     {
       "ref": "GOM-M",
@@ -9283,7 +9283,7 @@
       "ref": "HS-USB-M200-16G",
       "designation": "CLE 16GB USB CLASSIC 3.0 HIKSEMI HS-USB-M200 16G U3",
       "prix": 75.0,
-      "stock": 8
+      "stock": 7
     },
     {
       "ref": "HS-USB-M200-32G",
@@ -9440,7 +9440,7 @@
       "ref": "INT-S12",
       "designation": "INTERCLAIRES CARTONE SICLA (1-12)",
       "prix": 30.0,
-      "stock": 70
+      "stock": 68
     },
     {
       "ref": "IP-004",
@@ -10522,7 +10522,7 @@
       "ref": "M90",
       "designation": "LOGITECH Mouse M90 (Mouton-Boat) Noire",
       "prix": 60.0,
-      "stock": 6
+      "stock": 0
     },
     {
       "ref": "M910X",
@@ -10688,7 +10688,7 @@
       "ref": "MI034-5",
       "designation": "MOTARRO ENCRE BLEU LIQUIDE",
       "prix": 12.0,
-      "stock": 20
+      "stock": 19
     },
     {
       "ref": "MI035-5",
@@ -10806,7 +10806,7 @@
       "ref": "MON-N",
       "designation": "MARQUEUR MONAMI NOIR",
       "prix": 10.0,
-      "stock": 91
+      "stock": 90
     },
     {
       "ref": "MON-R",
@@ -11055,7 +11055,7 @@
       "ref": "NAV80G",
       "designation": "RAMETTE DE PAPIER NAVIGATOR - A4 - 80G",
       "prix": 60.0,
-      "stock": 9,
+      "stock": 64,
       "image": "images/produits/nav80g.webp"
     },
     {
@@ -11214,7 +11214,7 @@
       "ref": "NWC-CE285A",
       "designation": "TONER WORD CB435A/CB436A/CE285A/CE278A NOIR",
       "prix": 150.0,
-      "stock": 34
+      "stock": 33
     },
     {
       "ref": "NWC-CF226A",
@@ -11644,7 +11644,7 @@
       "ref": "PC-210",
       "designation": "TONER WORD NWC-PC210 COMPATIBLE PANTUM 2500",
       "prix": 240.0,
-      "stock": 3
+      "stock": 0
     },
     {
       "ref": "PC-24/32",
@@ -12143,7 +12143,7 @@
       "ref": "PP-0013",
       "designation": "POCHETTES A PLASTIFIER A4 125MIC",
       "prix": 180.0,
-      "stock": 13
+      "stock": 7
     },
     {
       "ref": "PP005",
@@ -12671,7 +12671,7 @@
       "ref": "PX120300",
       "designation": "CRAYON Y-PLUS 8mm 12*12 / PX120300",
       "prix": 4.0,
-      "stock": 72
+      "stock": 43
     },
     {
       "ref": "Q8848-60001",
@@ -12781,7 +12781,7 @@
       "ref": "R-180G",
       "designation": "CHEMISE CARTONNEE ROUSE 180g",
       "prix": 80.0,
-      "stock": 4
+      "stock": 2
     },
     {
       "ref": "R-2",
@@ -12817,7 +12817,7 @@
       "ref": "R30CM",
       "designation": "REGLE 30CM CETVEL ARK",
       "prix": 5.0,
-      "stock": 24
+      "stock": 12
     },
     {
       "ref": "R32304",
@@ -13247,7 +13247,7 @@
       "ref": "RN4-0040",
       "designation": "REGISTRE NOIR 4 MAIN",
       "prix": 38.0,
-      "stock": 21
+      "stock": 11
     },
     {
       "ref": "RN5-0036",
@@ -13361,7 +13361,7 @@
       "ref": "S.770B",
       "designation": "STYLO SMART 0.7MM 770 BLEU",
       "prix": 2.0,
-      "stock": 880
+      "stock": 679
     },
     {
       "ref": "S0050",
@@ -13397,7 +13397,7 @@
       "ref": "S1017BP",
       "designation": "CISEAU POUR BUREAU S1017BP",
       "prix": 30.0,
-      "stock": 12
+      "stock": 6
     },
     {
       "ref": "S108",
@@ -13593,7 +13593,7 @@
       "ref": "S650N",
       "designation": "STYLO SMART 650Q NOIR",
       "prix": 2.0,
-      "stock": 50
+      "stock": 49
     },
     {
       "ref": "S6700/12",
@@ -14062,7 +14062,7 @@
       "ref": "SICLA-OR",
       "designation": "CLASSEUR SICLA ORANGE",
       "prix": 28.0,
-      "stock": 13
+      "stock": 12
     },
     {
       "ref": "SICLA-R",
@@ -14104,7 +14104,7 @@
       "ref": "SIDI-ALI33",
       "designation": "SIDI ALI 33CL",
       "prix": 2.0,
-      "stock": 1140
+      "stock": 1128
     },
     {
       "ref": "SIDI-ALII-15",
@@ -14871,7 +14871,7 @@
       "ref": "TB-GX33",
       "designation": "TROMBONNES EN COULER BOSTON 100 PCS GX33",
       "prix": 7.0,
-      "stock": 78
+      "stock": 56
     },
     {
       "ref": "T-BLEU",
@@ -15594,7 +15594,7 @@
       "ref": "TRAC-50M",
       "designation": "ROULEAU PAPIER TRACEUR 90G 50M",
       "prix": 150.0,
-      "stock": 0
+      "stock": 4
     },
     {
       "ref": "TR-P",
@@ -15764,7 +15764,7 @@
       "ref": "UHU-8",
       "designation": "UHU STIC 8,2G",
       "prix": 8.0,
-      "stock": 114
+      "stock": 113
     },
     {
       "ref": "UHU-80",
@@ -15971,7 +15971,7 @@
       "ref": "VALUE-O",
       "designation": "RAMETTE PAPIER A4 VALUE OFFICE 500 SHEETS",
       "prix": 50.0,
-      "stock": 112
+      "stock": 82
     },
     {
       "ref": "VARTA-AA",
@@ -16098,7 +16098,7 @@
       "ref": "W-106A",
       "designation": "TONER WORLD (106A) W1106A",
       "prix": 200.0,
-      "stock": 12
+      "stock": 10
     },
     {
       "ref": "W1106",
@@ -16418,7 +16418,7 @@
       "ref": "WB-105N",
       "designation": "MARQUEUR WHITE BOARD KeYiTe NOIR",
       "prix": 8.0,
-      "stock": 11
+      "stock": 10
     },
     {
       "ref": "WB-105R",
@@ -16715,7 +16715,7 @@
       "ref": "XO-2353",
       "designation": "SCOTCH BUREAU MOYEN EXPRESS XO-2353",
       "prix": 4.0,
-      "stock": 23
+      "stock": 15
     },
     {
       "ref": "XO-3329",
@@ -16739,7 +16739,7 @@
       "ref": "XO-4487",
       "designation": "CHEMISE PERFORE EXPRESS 40MIC XO-4487",
       "prix": 70.0,
-      "stock": 4
+      "stock": 3
     },
     {
       "ref": "XO-4494",
