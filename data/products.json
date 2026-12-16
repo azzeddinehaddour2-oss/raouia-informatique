@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T06:00:02",
-  "count": 2743,
+  "generated_at": "2026-12-16T06:00:02",
+  "count": 2746,
   "products": [
     {
       "ref": "000001",
@@ -339,7 +339,7 @@
       "ref": "192-A5",
       "designation": "CAHIER PIQUE 192 PAGES A5",
       "prix": 8.0,
-      "stock": 5
+      "stock": 0
     },
     {
       "ref": "1T-NVME",
@@ -1422,7 +1422,7 @@
       "ref": "ABD-246",
       "designation": "AGRAFES BOSTON 1000 PIECES DORE 24/6 369D",
       "prix": 7.0,
-      "stock": 49
+      "stock": 48
     },
     {
       "ref": "AC/DC",
@@ -1649,7 +1649,7 @@
       "ref": "ADP-90YB",
       "designation": "CHARGEUR SONY ORIGINAL 19,5V-4,7A",
       "prix": 150.0,
-      "stock": 2
+      "stock": 1
     },
     {
       "ref": "ADSL",
@@ -2161,7 +2161,7 @@
       "ref": "B3022",
       "designation": "AGRAFEUSE COMIX 24/6 96PS B3022",
       "prix": 90.0,
-      "stock": 15
+      "stock": 13
     },
     {
       "ref": "B3058",
@@ -2367,7 +2367,7 @@
       "ref": "BC-100",
       "designation": "BOITE ARCHIVE CARTONE MM100",
       "prix": 7.0,
-      "stock": 6
+      "stock": 36
     },
     {
       "ref": "BC-2EXP",
@@ -2464,14 +2464,14 @@
       "ref": "BIC-B",
       "designation": "STYLO BIC BLEU",
       "prix": 1.5,
-      "stock": 841,
+      "stock": 788,
       "image": "images/produits/bic-b.webp"
     },
     {
       "ref": "BIC-BV",
       "designation": "MARQUEUR TABLEAU BIC BLEU  VELLEDA",
       "prix": 10.0,
-      "stock": 7,
+      "stock": 6,
       "image": "images/produits/bic-bv.webp"
     },
     {
@@ -2497,14 +2497,14 @@
       "ref": "BIC-N",
       "designation": "STYLO BIC NOIR",
       "prix": 1.5,
-      "stock": 157,
+      "stock": 105,
       "image": "images/produits/bic-n.webp"
     },
     {
       "ref": "BIC-R",
       "designation": "STYLO BIC ROUGE",
       "prix": 1.5,
-      "stock": 516
+      "stock": 514
     },
     {
       "ref": "BIC-RV",
@@ -2516,7 +2516,7 @@
       "ref": "BIC-V",
       "designation": "STYLO BIC VERT",
       "prix": 1.5,
-      "stock": 409,
+      "stock": 357,
       "image": "images/produits/bic-v.webp"
     },
     {
@@ -2696,7 +2696,7 @@
       "ref": "BN-1521",
       "designation": "BLOC NOTE A5 15*21 5/5 100P 13521",
       "prix": 12.0,
-      "stock": 55
+      "stock": 45
     },
     {
       "ref": "BNC",
@@ -2816,7 +2816,7 @@
       "ref": "BR-002",
       "designation": "CABLE TYPE-C TYPE-C  BRUDER BR-002",
       "prix": 40.0,
-      "stock": 18
+      "stock": 17
     },
     {
       "ref": "BR-008",
@@ -2882,7 +2882,7 @@
       "ref": "BR-CH1",
       "designation": "CHARGEUR USB TYP C  18W  BR-CH1",
       "prix": 70.0,
-      "stock": 23
+      "stock": 22
     },
     {
       "ref": "BRIDGESTONE",
@@ -3110,7 +3110,7 @@
       "ref": "C-180G",
       "designation": "CHEMISE CARTONNEE MULTICOULEUR 180g",
       "prix": 85.0,
-      "stock": 11
+      "stock": 6
     },
     {
       "ref": "C18-I",
@@ -3386,7 +3386,7 @@
       "ref": "CA100",
       "designation": "CABLE ALIMENTATION PC PORTABLE 1,5",
       "prix": 30.0,
-      "stock": 230
+      "stock": 229
     },
     {
       "ref": "CA-10M",
@@ -3940,7 +3940,7 @@
       "ref": "CC-180G",
       "designation": "CHEMISE CARTONNEE COULEUR DETAIL 180g",
       "prix": 1.0,
-      "stock": 4
+      "stock": 3
     },
     {
       "ref": "CC-2008",
@@ -4049,7 +4049,7 @@
       "ref": "CD-2381",
       "designation": "CATIGA CD-2381 CALCULATRUCE ELECTRONIQUE",
       "prix": 150.0,
-      "stock": 5
+      "stock": 4
     },
     {
       "ref": "CD-2449",
@@ -4067,13 +4067,13 @@
       "ref": "CD2472",
       "designation": "CALCULER 12CHF 155x103MM CATIGA--40PCS/CTN CD2472",
       "prix": 100.0,
-      "stock": 3
+      "stock": 0
     },
     {
       "ref": "CD2476",
       "designation": "CALCULER 12CHF 124x86MM CATIGA  CD2476",
       "prix": 80.0,
-      "stock": 11
+      "stock": 4
     },
     {
       "ref": "CD-2488",
@@ -4097,7 +4097,7 @@
       "ref": "CD2646",
       "designation": "CALCUI ER 12CHF 196x144MM CATIGA 40PCS/CTN CD2646",
       "prix": 90.0,
-      "stock": 0
+      "stock": 1
     },
     {
       "ref": "CD-2655",
@@ -4109,13 +4109,13 @@
       "ref": "CD-2677RP",
       "designation": "CATIGA CD-2677RP CALCULATRICE ELECTRONIQUE 12CHF",
       "prix": 140.0,
-      "stock": 4
+      "stock": 0
     },
     {
       "ref": "CD-2799",
       "designation": "CATIGA CD-2799 CALCULATRICE ELECTRONIQUE 12CHF",
       "prix": 120.0,
-      "stock": 4
+      "stock": 0
     },
     {
       "ref": "CD-65W",
@@ -4631,7 +4631,7 @@
       "ref": "CH200",
       "designation": "CHEMISE BULLE C200 DETAIL",
       "prix": 0.5,
-      "stock": 25
+      "stock": 19
     },
     {
       "ref": "CH200W",
@@ -5145,6 +5145,12 @@
       "stock": 0
     },
     {
+      "ref": "COF9KG",
+      "designation": "COFFRET POUR EXTINCTEUR 9 KG",
+      "prix": 260.0,
+      "stock": 0
+    },
+    {
       "ref": "COL-01",
       "designation": "MARQUEUR HI-TEXT PRMANENT",
       "prix": 10.0,
@@ -5204,7 +5210,7 @@
       "ref": "CON-J",
       "designation": "PAPIER CONSON JAUNE A2",
       "prix": 8.0,
-      "stock": 2,
+      "stock": 1,
       "image": "images/produits/con-j.webp"
     },
     {
@@ -5468,7 +5474,7 @@
       "ref": "CRB-0021",
       "designation": "CHEMISE A RABAT CARTONNEE SICLA BLEU",
       "prix": 10.0,
-      "stock": 49
+      "stock": 48
     },
     {
       "ref": "CRBC-0024",
@@ -5560,7 +5566,7 @@
       "ref": "CRR-0020",
       "designation": "CHEMISE A RABAT CARTONNEE SICLA ROUGE",
       "prix": 10.0,
-      "stock": 8
+      "stock": 7
     },
     {
       "ref": "CRR-655",
@@ -7173,7 +7179,7 @@
       "ref": "ENV-21V",
       "designation": "ENVELOPPES KRAFT JAUNE 21V MINI",
       "prix": 0.5,
-      "stock": 1492
+      "stock": 1490
     },
     {
       "ref": "ENV-229/324",
@@ -7263,7 +7269,7 @@
       "ref": "ENV-A5",
       "designation": "ENVELOPPES A5  KRAFT 162*229     V",
       "prix": 1.5,
-      "stock": 781
+      "stock": 779
     },
     {
       "ref": "ENV-A5P",
@@ -7853,7 +7859,7 @@
       "ref": "GAZ-229X324",
       "designation": "ENVELOPPES POCHETTE KRAFT A4 GAZELLE  229*324 mm BLANC",
       "prix": 3.0,
-      "stock": 863
+      "stock": 861
     },
     {
       "ref": "G-CF279",
@@ -8556,6 +8562,12 @@
       "designation": "PORTE CACHET HANLIN 6P 1 ETAGE",
       "prix": 40.0,
       "stock": 3
+    },
+    {
+      "ref": "HOS50",
+      "designation": "HOUSSE EXTINCTEUR 50 KG POUDRE",
+      "prix": 180.0,
+      "stock": 0
     },
     {
       "ref": "HP/TB",
@@ -9775,7 +9787,7 @@
       "ref": "KB8236",
       "designation": "DI FASHION CLAVIER KB8236",
       "prix": 60.0,
-      "stock": 9
+      "stock": 4
     },
     {
       "ref": "KC01",
@@ -9925,7 +9937,7 @@
       "ref": "KONICA-B",
       "designation": "TONER KONICA ORIGINAL SANS EMBALLAGE BLEU",
       "prix": 900.0,
-      "stock": 6
+      "stock": 5
     },
     {
       "ref": "KONICA-J",
@@ -9937,13 +9949,13 @@
       "ref": "KONICA-M",
       "designation": "TONER KONICA ORIGINAL SANS EMBALLAGE MAGENTA",
       "prix": 900.0,
-      "stock": 8
+      "stock": 7
     },
     {
       "ref": "KONICA-Y",
       "designation": "TONER KONICA ORIGINAL SANS EMBALLAGE YELLOW",
       "prix": 900.0,
-      "stock": 4
+      "stock": 3
     },
     {
       "ref": "L13/I5",
@@ -10540,7 +10552,7 @@
       "ref": "MA002-12",
       "designation": "MOTARRO TROMBONNES 33MM  100PCS",
       "prix": 6.0,
-      "stock": 60
+      "stock": 59
     },
     {
       "ref": "MAC16-1TB",
@@ -10932,6 +10944,12 @@
       "stock": 1
     },
     {
+      "ref": "MS-PP1180B",
+      "designation": "CHEMISE PERFORE M OFFICE 80MIC MS-PP1180B",
+      "prix": 75.0,
+      "stock": 16
+    },
+    {
       "ref": "MTK04",
       "designation": "CLAVIER USB NORMAIL NT-K8236S",
       "prix": 60.0,
@@ -11055,7 +11073,7 @@
       "ref": "NAV80G",
       "designation": "RAMETTE DE PAPIER NAVIGATOR - A4 - 80G",
       "prix": 60.0,
-      "stock": 64,
+      "stock": 53,
       "image": "images/produits/nav80g.webp"
     },
     {
@@ -11214,7 +11232,7 @@
       "ref": "NWC-CE285A",
       "designation": "TONER WORD CB435A/CB436A/CE285A/CE278A NOIR",
       "prix": 150.0,
-      "stock": 33
+      "stock": 27
     },
     {
       "ref": "NWC-CF226A",
@@ -11418,7 +11436,7 @@
       "ref": "P2001",
       "designation": "CACHETS KASEM STYLO P2001",
       "prix": 120.0,
-      "stock": 17
+      "stock": 16
     },
     {
       "ref": "P-20W",
@@ -11656,7 +11674,7 @@
       "ref": "PC-5STAR",
       "designation": "PAPIER CONSSON COLEUR 24/32 240G",
       "prix": 18.0,
-      "stock": 6
+      "stock": 5
     },
     {
       "ref": "PC-9376",
@@ -12173,7 +12191,7 @@
       "ref": "PPJ931-3",
       "designation": "CHEMISE PERFORE ECOLO PPJ931-3",
       "prix": 70.0,
-      "stock": 24
+      "stock": 4
     },
     {
       "ref": "P-PLA3",
@@ -14104,7 +14122,7 @@
       "ref": "SIDI-ALI33",
       "designation": "SIDI ALI 33CL",
       "prix": 2.0,
-      "stock": 1128
+      "stock": 1122
     },
     {
       "ref": "SIDI-ALII-15",
@@ -14537,7 +14555,7 @@
       "ref": "S-USBL",
       "designation": "SOURIS USB ORIGINALE MSI",
       "prix": 90.0,
-      "stock": 9
+      "stock": 8
     },
     {
       "ref": "S-USB-M200_16G",
@@ -15533,7 +15551,7 @@
       "ref": "TON-N",
       "designation": "TONER KONICA ORIGINAL SANS EMBALLAGE NOIR",
       "prix": 900.0,
-      "stock": 9
+      "stock": 7
     },
     {
       "ref": "TOR-4",
@@ -15971,13 +15989,13 @@
       "ref": "VALUE-O",
       "designation": "RAMETTE PAPIER A4 VALUE OFFICE 500 SHEETS",
       "prix": 50.0,
-      "stock": 82
+      "stock": 76
     },
     {
       "ref": "VARTA-AA",
       "designation": "PILE VARTA AA",
       "prix": 5.0,
-      "stock": 4
+      "stock": 2
     },
     {
       "ref": "VARTA-C",
