@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T06:00:02",
+  "generated_at": "2026-12-18T06:00:02",
   "count": 2746,
   "products": [
     {
       "ref": "000001",
       "designation": "SERPILIERE FRANCE CASA BN2 50X70CM",
       "prix": 12.0,
-      "stock": 36
+      "stock": 25
     },
     {
       "ref": "000045",
@@ -1493,7 +1493,7 @@
       "ref": "ACE-10L",
       "designation": "EAU JAVEL ACE 10L",
       "prix": 75.0,
-      "stock": 14
+      "stock": 9
     },
     {
       "ref": "ACE-2.5L",
@@ -2504,7 +2504,7 @@
       "ref": "BIC-R",
       "designation": "STYLO BIC ROUGE",
       "prix": 1.5,
-      "stock": 514
+      "stock": 513
     },
     {
       "ref": "BIC-RV",
@@ -2577,7 +2577,7 @@
       "ref": "BL-EXP",
       "designation": "BLANCO STYLO EXPRESS",
       "prix": 7.0,
-      "stock": 183
+      "stock": 182
     },
     {
       "ref": "BL-G2-7-8",
@@ -2647,7 +2647,7 @@
       "ref": "BLOC-A5",
       "designation": "BLOC NOTE NOIR FT A5 EN 100 FEUILLES",
       "prix": 35.0,
-      "stock": 25
+      "stock": 24
     },
     {
       "ref": "BL-WN151",
@@ -2858,7 +2858,7 @@
       "ref": "BR-AC-024-025",
       "designation": "ADAPTER BRUDER 25W TYPE C-USB BR-AC-024/025",
       "prix": 50.0,
-      "stock": 20
+      "stock": 19
     },
     {
       "ref": "BRC02",
@@ -3146,7 +3146,7 @@
       "ref": "C200",
       "designation": "CHEMISE BULLE 50g  200",
       "prix": 35.0,
-      "stock": 29
+      "stock": 28
     },
     {
       "ref": "C200041380",
@@ -3218,7 +3218,7 @@
       "ref": "C250G",
       "designation": "CROWN COUVERTURE CHROMOLUX 250G",
       "prix": 80.0,
-      "stock": 12
+      "stock": 11
     },
     {
       "ref": "C250-I",
@@ -3242,7 +3242,7 @@
       "ref": "C-2X1.5",
       "designation": "CABLE ELECTRIQUE 2*1,5",
       "prix": 8.0,
-      "stock": 1052
+      "stock": 1032
     },
     {
       "ref": "C300G",
@@ -3308,7 +3308,7 @@
       "ref": "C4312",
       "designation": "CACHET  MOBI STAMPS C4312",
       "prix": 120.0,
-      "stock": 18
+      "stock": 16
     },
     {
       "ref": "C4313",
@@ -3442,7 +3442,7 @@
       "ref": "CABLE-S",
       "designation": "CABLE SAMSUNG ORIGINAL",
       "prix": 30.0,
-      "stock": 0
+      "stock": 9
     },
     {
       "ref": "CAD-08",
@@ -3940,7 +3940,7 @@
       "ref": "CC-180G",
       "designation": "CHEMISE CARTONNEE COULEUR DETAIL 180g",
       "prix": 1.0,
-      "stock": 3
+      "stock": 2
     },
     {
       "ref": "CC-2008",
@@ -4199,7 +4199,7 @@
       "ref": "CE048",
       "designation": "SAVON 5  LITRES",
       "prix": 90.0,
-      "stock": 15
+      "stock": 10
     },
     {
       "ref": "CE049",
@@ -4631,7 +4631,7 @@
       "ref": "CH200",
       "designation": "CHEMISE BULLE C200 DETAIL",
       "prix": 0.5,
-      "stock": 19
+      "stock": 3
     },
     {
       "ref": "CH200W",
@@ -5224,7 +5224,7 @@
       "ref": "COP80G",
       "designation": "RAMETTE PAPIER CAPTAIN COPY A4 80g",
       "prix": 46.0,
-      "stock": 81
+      "stock": 70
     },
     {
       "ref": "COP-SA4",
@@ -7323,7 +7323,7 @@
       "ref": "ENV-SF",
       "designation": "ENVELOPPE BLANCHE SF 110*220",
       "prix": 1.0,
-      "stock": 557
+      "stock": 547
     },
     {
       "ref": "ENVT-0028",
@@ -7503,7 +7503,7 @@
       "ref": "EXP-A4",
       "designation": "RAMETTE PAPIER A4 EXPLORER 90G 500F",
       "prix": 85.0,
-      "stock": 20
+      "stock": 120
     },
     {
       "ref": "EXPRESS-40M",
@@ -9811,7 +9811,7 @@
       "ref": "KGT-32GB",
       "designation": "CLE KINGSTON 32 GB USB 3.1/3.0/2.0",
       "prix": 80.0,
-      "stock": 39
+      "stock": 38
     },
     {
       "ref": "KGT-64GB",
@@ -10214,7 +10214,7 @@
       "ref": "LOGT-M171",
       "designation": "SOURIS SANS FIL LOGITECH M171",
       "prix": 200.0,
-      "stock": 12,
+      "stock": 10,
       "image": "images/produits/logt-m171.webp"
     },
     {
@@ -10417,7 +10417,7 @@
       "ref": "M170",
       "designation": "SOURIS SANS FIL LOGITECH M170",
       "prix": 150.0,
-      "stock": 18,
+      "stock": 17,
       "image": "images/produits/m170.webp"
     },
     {
@@ -10552,7 +10552,7 @@
       "ref": "MA002-12",
       "designation": "MOTARRO TROMBONNES 33MM  100PCS",
       "prix": 6.0,
-      "stock": 59
+      "stock": 58
     },
     {
       "ref": "MAC16-1TB",
@@ -10748,7 +10748,7 @@
       "ref": "MIN-A2",
       "designation": "PAPIER MINISTER A2",
       "prix": 5.0,
-      "stock": 16
+      "stock": 15
     },
     {
       "ref": "MINI-AGB",
@@ -10812,25 +10812,25 @@
       "ref": "MON-B",
       "designation": "MARQUEUR MONAMI BLEU",
       "prix": 10.0,
-      "stock": 156
+      "stock": 60
     },
     {
       "ref": "MON-N",
       "designation": "MARQUEUR MONAMI NOIR",
       "prix": 10.0,
-      "stock": 90
+      "stock": -6
     },
     {
       "ref": "MON-R",
       "designation": "MARQUEUR MONAMI ROUGE",
       "prix": 10.0,
-      "stock": 107
+      "stock": 35
     },
     {
       "ref": "MON-V",
       "designation": "MARQUEUR MONAMI VERT",
       "prix": 10.0,
-      "stock": 91
+      "stock": 19
     },
     {
       "ref": "MP02",
@@ -11135,7 +11135,7 @@
       "ref": "NEX-CAT6",
       "designation": "NEXANS BOBINE CABLE INFORMATIQUE CAT6 ORANGE 500M",
       "prix": 7.5,
-      "stock": 532
+      "stock": -78
     },
     {
       "ref": "NGF008",
@@ -11674,7 +11674,7 @@
       "ref": "PC-5STAR",
       "designation": "PAPIER CONSSON COLEUR 24/32 240G",
       "prix": 18.0,
-      "stock": 5
+      "stock": 4
     },
     {
       "ref": "PC-9376",
@@ -11998,7 +11998,7 @@
       "ref": "PL-305-PD",
       "designation": "CABLE TYPE-C IPHONE  PLUSTAR PL-305 PD",
       "prix": 30.0,
-      "stock": 15
+      "stock": 14
     },
     {
       "ref": "PL-306-PD",
@@ -12763,7 +12763,7 @@
       "ref": "R-142321",
       "designation": "STYLO FABER CASTELL 142321 ROUGE",
       "prix": 3.0,
-      "stock": 25
+      "stock": 23
     },
     {
       "ref": "R14C",
@@ -12877,7 +12877,7 @@
       "ref": "R545521",
       "designation": "STYLO FABER CASTELL PILOT 545521 ROUGE",
       "prix": 5.0,
-      "stock": 35
+      "stock": 33
     },
     {
       "ref": "R-555999",
@@ -13635,7 +13635,7 @@
       "ref": "S850R",
       "designation": "STYLO SMART 850Q ROUGE",
       "prix": 2.0,
-      "stock": 97
+      "stock": 96
     },
     {
       "ref": "SAC-01",
@@ -14194,7 +14194,7 @@
       "ref": "S-NOVO",
       "designation": "SCOTCH D'EMBALLAGE NOVO",
       "prix": 10.0,
-      "stock": 11
+      "stock": 9
     },
     {
       "ref": "SO-40M",
@@ -14974,14 +14974,14 @@
       "ref": "TC-C36QN",
       "designation": "Tiandy TC-C36QN 2ENA-4 Camera 6MP Fixed Color Market Bullet",
       "prix": 700.0,
-      "stock": 14,
+      "stock": 0,
       "image": "images/produits/tc-c36qn.webp"
     },
     {
       "ref": "TC-C36XN",
       "designation": "Tiandy TC-C36XN 2ENA-28 Camera 6MP Fixed Color Maker Turret",
       "prix": 700.0,
-      "stock": -3
+      "stock": 5
     },
     {
       "ref": "T-CF230A",
@@ -15005,13 +15005,13 @@
       "ref": "TC-P3S010",
       "designation": "TIANDY SWITCH PoE TC-P3S010",
       "prix": 430.0,
-      "stock": -1
+      "stock": 2
     },
     {
       "ref": "TC-P3S06",
       "designation": "Tiandy Switch PoE TC-P3S06 Spec:H/0402/AT/06",
       "prix": 0.0,
-      "stock": 49
+      "stock": 48
     },
     {
       "ref": "TC-R3110",
@@ -15557,7 +15557,7 @@
       "ref": "TOR-4",
       "designation": "TORCHON MICROFIBRE SUPER 40-30*4",
       "prix": 5.0,
-      "stock": 12
+      "stock": 0
     },
     {
       "ref": "TOS-19V",
@@ -15776,7 +15776,7 @@
       "ref": "UHU-7",
       "designation": "UHU TUBE 7g",
       "prix": 5.0,
-      "stock": 6
+      "stock": 5
     },
     {
       "ref": "UHU-8",
