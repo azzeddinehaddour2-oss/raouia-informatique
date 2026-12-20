@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T06:00:02",
-  "count": 2746,
+  "generated_at": "2026-12-20T06:00:02",
+  "count": 2748,
   "products": [
     {
       "ref": "000001",
@@ -163,7 +163,7 @@
       "ref": "11XMZ",
       "designation": "CHEMISE PERFOREE DETAIL",
       "prix": 1.0,
-      "stock": 65
+      "stock": 64
     },
     {
       "ref": "121212",
@@ -420,7 +420,7 @@
       "ref": "20W-USB-C",
       "designation": "CHARGUR APPLE 20W USB-C",
       "prix": 70.0,
-      "stock": 10,
+      "stock": 9,
       "image": "images/produits/20w-usb-c.webp"
     },
     {
@@ -2816,7 +2816,7 @@
       "ref": "BR-002",
       "designation": "CABLE TYPE-C TYPE-C  BRUDER BR-002",
       "prix": 40.0,
-      "stock": 17
+      "stock": 16
     },
     {
       "ref": "BR-008",
@@ -3110,7 +3110,7 @@
       "ref": "C-180G",
       "designation": "CHEMISE CARTONNEE MULTICOULEUR 180g",
       "prix": 85.0,
-      "stock": 6
+      "stock": 5
     },
     {
       "ref": "C18-I",
@@ -3940,7 +3940,7 @@
       "ref": "CC-180G",
       "designation": "CHEMISE CARTONNEE COULEUR DETAIL 180g",
       "prix": 1.0,
-      "stock": 2
+      "stock": 1
     },
     {
       "ref": "CC-2008",
@@ -4127,7 +4127,7 @@
       "ref": "CD-700MB",
       "designation": "CD-R ANGTE 50 700MB 80MIN",
       "prix": 5.0,
-      "stock": 116
+      "stock": 112
     },
     {
       "ref": "CD90W",
@@ -5013,7 +5013,7 @@
       "ref": "CL_A5",
       "designation": "CLASSEUR SICLA NOIR A5 195.280.80",
       "prix": 20.0,
-      "stock": 7
+      "stock": 3
     },
     {
       "ref": "CL-006",
@@ -9518,7 +9518,7 @@
       "ref": "IP-C510",
       "designation": "FAST CABLE IPHONE 1200 MM VI-C510",
       "prix": 20.0,
-      "stock": 4
+      "stock": 3
     },
     {
       "ref": "IP-D20",
@@ -11232,7 +11232,7 @@
       "ref": "NWC-CE285A",
       "designation": "TONER WORD CB435A/CB436A/CE285A/CE278A NOIR",
       "prix": 150.0,
-      "stock": 27
+      "stock": 26
     },
     {
       "ref": "NWC-CF226A",
@@ -11400,7 +11400,7 @@
       "ref": "P-100V",
       "designation": "PORTE DOCUMENT 100 VUES",
       "prix": 35.0,
-      "stock": 15
+      "stock": 14
     },
     {
       "ref": "P1200",
@@ -11481,7 +11481,7 @@
       "ref": "P2500",
       "designation": "IMPRIMANTE PANTUM P2500/P2200 BLACK",
       "prix": 1300.0,
-      "stock": 3
+      "stock": 2
     },
     {
       "ref": "P-2612A",
@@ -12191,7 +12191,7 @@
       "ref": "PPJ931-3",
       "designation": "CHEMISE PERFORE ECOLO PPJ931-3",
       "prix": 70.0,
-      "stock": 4
+      "stock": 3
     },
     {
       "ref": "P-PLA3",
@@ -12629,7 +12629,7 @@
       "ref": "PVC120",
       "designation": "PVC COUVERTURE TRANSPARANT TURBO A4-120",
       "prix": 75.0,
-      "stock": 4
+      "stock": 3
     },
     {
       "ref": "PVC-XO-2841",
@@ -14122,7 +14122,7 @@
       "ref": "SIDI-ALI33",
       "designation": "SIDI ALI 33CL",
       "prix": 2.0,
-      "stock": 1122
+      "stock": 1121
     },
     {
       "ref": "SIDI-ALII-15",
@@ -15612,7 +15612,7 @@
       "ref": "TRAC-50M",
       "designation": "ROULEAU PAPIER TRACEUR 90G 50M",
       "prix": 150.0,
-      "stock": 4
+      "stock": 0
     },
     {
       "ref": "TR-P",
@@ -16605,6 +16605,18 @@
       "designation": "TONER WORLD W-EP27/EP26/X25/CR NOIR",
       "prix": 250.0,
       "stock": 1
+    },
+    {
+      "ref": "WGT145000",
+      "designation": "WatchGuard Firebox T145 Appliance Only",
+      "prix": 6824.0,
+      "stock": 0
+    },
+    {
+      "ref": "WGT1450081",
+      "designation": "WatchGuard Total Security Suite for Firebox T145- 1- year",
+      "prix": 14050.0,
+      "stock": 0
     },
     {
       "ref": "WIN11-PRO",
