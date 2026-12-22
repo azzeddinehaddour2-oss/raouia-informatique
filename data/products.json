@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T06:00:02",
-  "count": 2748,
+  "generated_at": "2026-12-22T06:00:02",
+  "count": 2751,
   "products": [
     {
       "ref": "000001",
@@ -163,7 +163,7 @@
       "ref": "11XMZ",
       "designation": "CHEMISE PERFOREE DETAIL",
       "prix": 1.0,
-      "stock": 64
+      "stock": 61
     },
     {
       "ref": "121212",
@@ -254,7 +254,7 @@
       "ref": "1552",
       "designation": "AGRAFES DELTA STAPLES 24/6  1552",
       "prix": 5.0,
-      "stock": 247
+      "stock": 245
     },
     {
       "ref": "1566",
@@ -844,13 +844,13 @@
       "ref": "6608",
       "designation": "FLUORESCENT JAUNE MEMORY- 6608",
       "prix": 10.0,
-      "stock": 19
+      "stock": 29
     },
     {
       "ref": "6638-4",
       "designation": "FLUORESCENT 4 COULEURS BOSTON 6638-4",
       "prix": 25.0,
-      "stock": 4
+      "stock": 28
     },
     {
       "ref": "664-C",
@@ -1198,7 +1198,7 @@
       "ref": "A1830",
       "designation": "RUBAN ADHESIF 18MM*30MM BOSTON---480PCS/CTN A1830",
       "prix": 5.0,
-      "stock": 0
+      "stock": 1
     },
     {
       "ref": "A1997",
@@ -1313,7 +1313,7 @@
       "ref": "A5-170/250",
       "designation": "ENVELOPPES A5 POCHETTE KRAFT 170*250 GAZELLE",
       "prix": 1.5,
-      "stock": 250
+      "stock": 249
     },
     {
       "ref": "A-541",
@@ -1410,7 +1410,7 @@
       "ref": "AB-0084",
       "designation": "AGRAFES BOSTON 1000 PIECES 24/6  369N",
       "prix": 5.0,
-      "stock": 8
+      "stock": 48
     },
     {
       "ref": "AB-68",
@@ -2464,7 +2464,7 @@
       "ref": "BIC-B",
       "designation": "STYLO BIC BLEU",
       "prix": 1.5,
-      "stock": 788,
+      "stock": 782,
       "image": "images/produits/bic-b.webp"
     },
     {
@@ -2696,7 +2696,7 @@
       "ref": "BN-1521",
       "designation": "BLOC NOTE A5 15*21 5/5 100P 13521",
       "prix": 12.0,
-      "stock": 45
+      "stock": 65
     },
     {
       "ref": "BNC",
@@ -3242,7 +3242,7 @@
       "ref": "C-2X1.5",
       "designation": "CABLE ELECTRIQUE 2*1,5",
       "prix": 8.0,
-      "stock": 1032
+      "stock": 1427
     },
     {
       "ref": "C300G",
@@ -3302,7 +3302,7 @@
       "ref": "C4311",
       "designation": "CACHET  MOBI STAMPS C4311",
       "prix": 120.0,
-      "stock": 8
+      "stock": 7
     },
     {
       "ref": "C4312",
@@ -3874,7 +3874,7 @@
       "ref": "CB1017",
       "designation": "CISEAU POUR BUREAU CB1017",
       "prix": 18.0,
-      "stock": 19
+      "stock": 18
     },
     {
       "ref": "CB-240G",
@@ -3940,7 +3940,7 @@
       "ref": "CC-180G",
       "designation": "CHEMISE CARTONNEE COULEUR DETAIL 180g",
       "prix": 1.0,
-      "stock": 1
+      "stock": 94
     },
     {
       "ref": "CC-2008",
@@ -4181,7 +4181,7 @@
       "ref": "CE034",
       "designation": "PAPIER HYGINIQUE GRAND TAILLE",
       "prix": 25.0,
-      "stock": 290
+      "stock": 236
     },
     {
       "ref": "CE037",
@@ -4631,7 +4631,7 @@
       "ref": "CH200",
       "designation": "CHEMISE BULLE C200 DETAIL",
       "prix": 0.5,
-      "stock": 3
+      "stock": 95
     },
     {
       "ref": "CH200W",
@@ -7606,7 +7606,7 @@
       "ref": "FABR-1761",
       "designation": "PAQUET FLUORESCENT 4 CLR FABER-CASTELL",
       "prix": 48.0,
-      "stock": 0
+      "stock": 2
     },
     {
       "ref": "FAIR1-2",
@@ -8235,7 +8235,7 @@
       "ref": "HDD-4T",
       "designation": "WESTERN DIGITAL Disque dur interne 3.5\" 4To, Purple (surveillance)",
       "prix": 1500.0,
-      "stock": 0
+      "stock": 1
     },
     {
       "ref": "HDD-4TP",
@@ -8247,7 +8247,7 @@
       "ref": "HDD-6T",
       "designation": "WESTERN DIGITAL Disque dur interne (HDD) 3.5\" 6To, Purple",
       "prix": 2500.0,
-      "stock": 1
+      "stock": 3
     },
     {
       "ref": "HDM-10M",
@@ -9512,7 +9512,7 @@
       "ref": "IP-6A",
       "designation": "CABLE IPHO TYPE-C 6A  BR-001",
       "prix": 30.0,
-      "stock": 6
+      "stock": 5
     },
     {
       "ref": "IP-C510",
@@ -10748,7 +10748,7 @@
       "ref": "MIN-A2",
       "designation": "PAPIER MINISTER A2",
       "prix": 5.0,
-      "stock": 15
+      "stock": 14
     },
     {
       "ref": "MINI-AGB",
@@ -10818,7 +10818,7 @@
       "ref": "MON-N",
       "designation": "MARQUEUR MONAMI NOIR",
       "prix": 10.0,
-      "stock": -6
+      "stock": 5
     },
     {
       "ref": "MON-R",
@@ -11135,7 +11135,7 @@
       "ref": "NEX-CAT6",
       "designation": "NEXANS BOBINE CABLE INFORMATIQUE CAT6 ORANGE 500M",
       "prix": 7.5,
-      "stock": -78
+      "stock": 1072
     },
     {
       "ref": "NGF008",
@@ -12108,6 +12108,12 @@
       "designation": "POUBELLE PLASTIQUE",
       "prix": 30.0,
       "stock": 2
+    },
+    {
+      "ref": "PO01",
+      "designation": "POCHETTE ORGINALE",
+      "prix": 400.0,
+      "stock": 0
     },
     {
       "ref": "POR-CLE",
@@ -13505,6 +13511,12 @@
       "image": "images/produits/s25fe-256g.webp"
     },
     {
+      "ref": "S26-256G",
+      "designation": "SAMSUNG Galaxy S26 Ultra 5G Dual Sim (12GB | 256 GB) - NOIR",
+      "prix": 11500.0,
+      "stock": 0
+    },
+    {
       "ref": "S2710A",
       "designation": "MACHINE DESTRUCTEUR COMIX 1PCS/CTN S2710A",
       "prix": 1550.0,
@@ -13666,7 +13678,7 @@
       "ref": "SAM-45W",
       "designation": "CHARGEUR SAMSUNG 45W TYPE C",
       "prix": 100.0,
-      "stock": 9,
+      "stock": 7,
       "image": "images/produits/sam-45w.webp"
     },
     {
@@ -13800,7 +13812,7 @@
       "ref": "SB112",
       "designation": "BLANCO TURBO SB112",
       "prix": 7.0,
-      "stock": 10
+      "stock": 11
     },
     {
       "ref": "SB-40M",
@@ -14122,7 +14134,7 @@
       "ref": "SIDI-ALI33",
       "designation": "SIDI ALI 33CL",
       "prix": 2.0,
-      "stock": 1121
+      "stock": 1118
     },
     {
       "ref": "SIDI-ALII-15",
@@ -14248,7 +14260,7 @@
       "ref": "SP-1.5M",
       "designation": "CABLE IMPRIMANTE HIGH SPEED 1,5M",
       "prix": 30.0,
-      "stock": 4
+      "stock": 3
     },
     {
       "ref": "SP-10M",
@@ -14626,6 +14638,12 @@
       "image": "images/produits/t16u7.webp"
     },
     {
+      "ref": "T1933",
+      "designation": "RUBAN ADHESIF 19MMx33MM BOSTON---480PCS/CTN t1933",
+      "prix": 5.0,
+      "stock": 40
+    },
+    {
       "ref": "T200N",
       "designation": "Hiksemi T200N External Hard Drive 1TB",
       "prix": 1300.0,
@@ -14889,7 +14907,7 @@
       "ref": "TB-GX33",
       "designation": "TROMBONNES EN COULER BOSTON 100 PCS GX33",
       "prix": 7.0,
-      "stock": 56
+      "stock": 54
     },
     {
       "ref": "T-BLEU",
@@ -14974,14 +14992,14 @@
       "ref": "TC-C36QN",
       "designation": "Tiandy TC-C36QN 2ENA-4 Camera 6MP Fixed Color Market Bullet",
       "prix": 700.0,
-      "stock": 0,
+      "stock": 6,
       "image": "images/produits/tc-c36qn.webp"
     },
     {
       "ref": "TC-C36XN",
       "designation": "Tiandy TC-C36XN 2ENA-28 Camera 6MP Fixed Color Maker Turret",
       "prix": 700.0,
-      "stock": 5
+      "stock": 2
     },
     {
       "ref": "T-CF230A",
@@ -15005,7 +15023,7 @@
       "ref": "TC-P3S010",
       "designation": "TIANDY SWITCH PoE TC-P3S010",
       "prix": 430.0,
-      "stock": 2
+      "stock": 5
     },
     {
       "ref": "TC-P3S06",
@@ -15029,7 +15047,7 @@
       "ref": "TC-R3220",
       "designation": "TC-R3220 416HA 2HDD 20ch PSE***** AI**** NVR Up to 20-ch IP camera",
       "prix": 2700.0,
-      "stock": 0
+      "stock": 1
     },
     {
       "ref": "TCR8116",
@@ -15575,7 +15593,7 @@
       "ref": "TP-002",
       "designation": "TAPIS DE SOURIS",
       "prix": 20.0,
-      "stock": 7
+      "stock": 6
     },
     {
       "ref": "TP-2",
@@ -15612,7 +15630,7 @@
       "ref": "TRAC-50M",
       "designation": "ROULEAU PAPIER TRACEUR 90G 50M",
       "prix": 150.0,
-      "stock": 0
+      "stock": 8
     },
     {
       "ref": "TR-P",
@@ -16116,7 +16134,7 @@
       "ref": "W-106A",
       "designation": "TONER WORLD (106A) W1106A",
       "prix": 200.0,
-      "stock": 10
+      "stock": 3
     },
     {
       "ref": "W1106",
@@ -16152,7 +16170,7 @@
       "ref": "W1500A-W",
       "designation": "TONER HP 150A W1500A WORD",
       "prix": 200.0,
-      "stock": 13
+      "stock": 8
     },
     {
       "ref": "W1510",
