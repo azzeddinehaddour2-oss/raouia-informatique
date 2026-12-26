@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:00:02",
+  "generated_at": "2026-12-26T06:00:02",
   "count": 2754,
   "products": [
     {
@@ -163,7 +163,7 @@
       "ref": "11XMZ",
       "designation": "CHEMISE PERFOREE DETAIL",
       "prix": 1.0,
-      "stock": 61
+      "stock": 59
     },
     {
       "ref": "121212",
@@ -672,7 +672,7 @@
       "ref": "3P700F",
       "designation": "Eaton 3P Ellipse 700 FR",
       "prix": 1300.0,
-      "stock": 2
+      "stock": 1
     },
     {
       "ref": "4007BB",
@@ -1289,7 +1289,7 @@
       "ref": "A3-M",
       "designation": "RAMETTE PAPIER MISTRO A3 80G",
       "prix": 120.0,
-      "stock": 9
+      "stock": 8
     },
     {
       "ref": "A3-NAV",
@@ -2470,7 +2470,7 @@
       "ref": "BIC-B",
       "designation": "STYLO BIC BLEU",
       "prix": 1.5,
-      "stock": 632,
+      "stock": 631,
       "image": "images/produits/bic-b.webp"
     },
     {
@@ -3454,7 +3454,7 @@
       "ref": "CABLE-S",
       "designation": "CABLE SAMSUNG ORIGINAL",
       "prix": 30.0,
-      "stock": 9
+      "stock": 8
     },
     {
       "ref": "CAD-08",
@@ -3952,7 +3952,7 @@
       "ref": "CC-180G",
       "designation": "CHEMISE CARTONNEE COULEUR DETAIL 180g",
       "prix": 1.0,
-      "stock": 92
+      "stock": 90
     },
     {
       "ref": "CC-2008",
@@ -4436,7 +4436,7 @@
       "ref": "CF230A",
       "designation": "TONER WORD CF230A NOIR",
       "prix": 150.0,
-      "stock": 9
+      "stock": 4
     },
     {
       "ref": "CF259A",
@@ -4643,7 +4643,7 @@
       "ref": "CH200",
       "designation": "CHEMISE BULLE C200 DETAIL",
       "prix": 0.5,
-      "stock": 95
+      "stock": 94
     },
     {
       "ref": "CH200W",
@@ -7129,7 +7129,7 @@
     },
     {
       "ref": "EL-2136",
-      "designation": "CALCULATRICE ELECTRONIQUE EL-21396",
+      "designation": "CALCULATRICE ELECTRONIQUE EL-2136",
       "prix": 90.0,
       "stock": 3
     },
@@ -7871,7 +7871,7 @@
       "ref": "GAZ-229X324",
       "designation": "ENVELOPPES POCHETTE KRAFT A4 GAZELLE  229*324 mm BLANC",
       "prix": 3.0,
-      "stock": 861
+      "stock": 860
     },
     {
       "ref": "G-CF279",
@@ -12137,7 +12137,7 @@
       "ref": "POS-8370",
       "designation": "THERMAL RECEIPT PRINTER POS-8370",
       "prix": 900.0,
-      "stock": 1
+      "stock": 0
     },
     {
       "ref": "POS-CV",
@@ -15794,7 +15794,7 @@
       "ref": "UHU-21",
       "designation": "UHU STIC 21G",
       "prix": 15.0,
-      "stock": 59
+      "stock": 58
     },
     {
       "ref": "UHU-35C",
@@ -16019,7 +16019,7 @@
       "ref": "VALUE-O",
       "designation": "RAMETTE PAPIER A4 VALUE OFFICE 500 SHEETS",
       "prix": 50.0,
-      "stock": 74
+      "stock": 73
     },
     {
       "ref": "VARTA-AA",
@@ -16146,7 +16146,7 @@
       "ref": "W-106A",
       "designation": "TONER WORLD (106A) W1106A",
       "prix": 200.0,
-      "stock": 3
+      "stock": 2
     },
     {
       "ref": "W1106",
