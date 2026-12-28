@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:00:02",
+  "generated_at": "2026-12-28T06:00:02",
   "count": 2754,
   "products": [
     {
@@ -1715,7 +1715,7 @@
       "ref": "AG+A5+PB",
       "designation": "COFFRET AGENDA A5 AVEC POWER BANK",
       "prix": 500.0,
-      "stock": 1
+      "stock": 0
     },
     {
       "ref": "AG-10CM",
@@ -1745,7 +1745,7 @@
       "ref": "AG-A5+ST",
       "designation": "COFFRET AGENDA A5 AVEC STYLO",
       "prix": 200.0,
-      "stock": 1
+      "stock": 0
     },
     {
       "ref": "AG-A6",
@@ -1883,7 +1883,7 @@
       "ref": "AMS-A5",
       "designation": "COFFRET AGENDA AMSPEC A5 AVEC STYLO + PORTE-CLES",
       "prix": 220.0,
-      "stock": 1
+      "stock": 0
     },
     {
       "ref": "AP-015",
