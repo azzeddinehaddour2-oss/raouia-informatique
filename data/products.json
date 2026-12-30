@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:00:02",
+  "generated_at": "2026-12-30T06:00:01",
   "count": 2754,
   "products": [
     {
@@ -483,13 +483,13 @@
       "ref": "2301A-C",
       "designation": "TONER NWC HP 2301A CYAN 230A 4203D",
       "prix": 320.0,
-      "stock": 2
+      "stock": 1
     },
     {
       "ref": "2302A-Y",
       "designation": "TONER NWC HP 2302A YELLOW 230A 4203D",
       "prix": 320.0,
-      "stock": 2
+      "stock": 1
     },
     {
       "ref": "2303A-M",
@@ -2137,13 +2137,13 @@
       "ref": "B-135",
       "designation": "BOITE ARCHIVE CARTONE MM135",
       "prix": 9.0,
-      "stock": 7
+      "stock": -13
     },
     {
       "ref": "B-160",
       "designation": "BOITE ARCHIVE CARTONE MM160",
       "prix": 12.0,
-      "stock": 50
+      "stock": 30
     },
     {
       "ref": "B232",
@@ -3116,7 +3116,7 @@
       "ref": "C-180G",
       "designation": "CHEMISE CARTONNEE MULTICOULEUR 180g",
       "prix": 85.0,
-      "stock": 5
+      "stock": 0
     },
     {
       "ref": "C18-I",
@@ -3904,13 +3904,13 @@
       "ref": "CB-500F",
       "designation": "CHEMISE BULLE BLEU MED PAPER 21*31 50g  500 FEUILLES",
       "prix": 50.0,
-      "stock": 0
+      "stock": 1
     },
     {
       "ref": "CB-50G",
       "designation": "CHEMISE BULLE ROSE MED PAPER 21*31 50g  500 FEUILLES",
       "prix": 50.0,
-      "stock": 6
+      "stock": 7
     },
     {
       "ref": "CB-C20050",
@@ -4193,7 +4193,7 @@
       "ref": "CE034",
       "designation": "PAPIER HYGINIQUE GRAND TAILLE",
       "prix": 25.0,
-      "stock": 236
+      "stock": 164
     },
     {
       "ref": "CE037",
@@ -4283,7 +4283,7 @@
       "ref": "CEC002",
       "designation": "Agrafes Maped  Réf  324405 1 paquet",
       "prix": 6.5,
-      "stock": 36
+      "stock": 0
     },
     {
       "ref": "CEC004",
@@ -4301,7 +4301,7 @@
       "ref": "CEC025",
       "designation": "Chemise à rabat  Cartonne",
       "prix": 9.8,
-      "stock": 8
+      "stock": -17
     },
     {
       "ref": "CEC027",
@@ -4313,7 +4313,7 @@
       "ref": "CEC041",
       "designation": "Crono classeur sicla 2 caneau",
       "prix": 32.0,
-      "stock": -15
+      "stock": 10
     },
     {
       "ref": "CEC049",
@@ -4333,19 +4333,19 @@
       "ref": "CEC059",
       "designation": "Intercalaire Alphabétique 1 paquet",
       "prix": 35.0,
-      "stock": 30
+      "stock": 0
     },
     {
       "ref": "CEC083",
       "designation": "Rame de papier A4 80g navigateur ou équivalant",
       "prix": 49.0,
-      "stock": -5
+      "stock": 45
     },
     {
       "ref": "CEC091",
       "designation": "Ribbo Epson FDfx-9000",
       "prix": 580.0,
-      "stock": 2
+      "stock": -1
     },
     {
       "ref": "CEC096",
@@ -4357,13 +4357,13 @@
       "ref": "CEC102",
       "designation": "Stylo BIC bleu",
       "prix": 1.7,
-      "stock": 0
+      "stock": 100
     },
     {
       "ref": "CEC107",
       "designation": "Toner HP 05A Black Original LaserJet CE505A",
       "prix": 1385.0,
-      "stock": 2,
+      "stock": -4,
       "image": "images/produits/cec107.webp"
     },
     {
@@ -4376,7 +4376,7 @@
       "ref": "CEC112",
       "designation": "Toner Original LaserJe 410 A / 207A/ 415A/ 203A B/Y/M/C",
       "prix": 1750.0,
-      "stock": 8
+      "stock": 4
     },
     {
       "ref": "CEC114",
@@ -4953,7 +4953,7 @@
       "ref": "CJ-500F",
       "designation": "CHEMISE BULLE JAUNE MED PAPER 21*31 50g  500 FEUILLES",
       "prix": 50.0,
-      "stock": 1
+      "stock": 2
     },
     {
       "ref": "CJA-004",
@@ -5836,7 +5836,7 @@
       "ref": "CV-500F",
       "designation": "CHEMISE BULLE VERT MED PAPER 21*31 50g  500 FEUILLES",
       "prix": 50.0,
-      "stock": 1
+      "stock": 2
     },
     {
       "ref": "CVG-0015",
@@ -11085,7 +11085,7 @@
       "ref": "NAV80G",
       "designation": "RAMETTE DE PAPIER NAVIGATOR - A4 - 80G",
       "prix": 60.0,
-      "stock": 48,
+      "stock": 28,
       "image": "images/produits/nav80g.webp"
     },
     {
@@ -14707,7 +14707,7 @@
       "ref": "T480S-I7",
       "designation": "LENOVO THINKPAD T480s  Core I7 8th 8gb RAM 256 SSD",
       "prix": 3000.0,
-      "stock": 1
+      "stock": 0
     },
     {
       "ref": "T-4M",
@@ -15794,7 +15794,7 @@
       "ref": "UHU-21",
       "designation": "UHU STIC 21G",
       "prix": 15.0,
-      "stock": 58
+      "stock": 46
     },
     {
       "ref": "UHU-35C",
@@ -16200,7 +16200,7 @@
       "ref": "W-2030",
       "designation": "TONER NWC HP W2030A 415A BLACK",
       "prix": 320.0,
-      "stock": 1
+      "stock": 0
     },
     {
       "ref": "W2030A",
@@ -16520,7 +16520,7 @@
       "ref": "W-CF212",
       "designation": "TONER WORLD CF212A/CB542A/CE322A JAUNE",
       "prix": 220.0,
-      "stock": 2
+      "stock": 1
     },
     {
       "ref": "W-CF213",
@@ -16677,7 +16677,7 @@
       "ref": "WOR-211A",
       "designation": "TONER WORD  CF211A/CB541A/CE321A BLEU",
       "prix": 180.0,
-      "stock": 1
+      "stock": 0
     },
     {
       "ref": "WOR-CF210",
