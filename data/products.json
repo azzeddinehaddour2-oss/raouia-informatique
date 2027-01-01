@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:00:01",
+  "generated_at": "2027-01-01T06:00:01",
   "count": 2754,
   "products": [
     {
@@ -2125,7 +2125,7 @@
       "ref": "B-126",
       "designation": "ENCRE A TAMPONS HUHUA BLEU N°126",
       "prix": 15.0,
-      "stock": 6
+      "stock": 1
     },
     {
       "ref": "B-12CM",
@@ -3424,7 +3424,7 @@
       "ref": "C-A4",
       "designation": "COUVERTURE CARTONNÉE A4 100 FEUILLES WAD DAHAB",
       "prix": 80.0,
-      "stock": 15
+      "stock": 10
     },
     {
       "ref": "CA80",
@@ -4193,13 +4193,13 @@
       "ref": "CE034",
       "designation": "PAPIER HYGINIQUE GRAND TAILLE",
       "prix": 25.0,
-      "stock": 164
+      "stock": 128
     },
     {
       "ref": "CE037",
       "designation": "PAQUET AIN ATLAS 12P",
       "prix": 30.0,
-      "stock": 10
+      "stock": -20
     },
     {
       "ref": "CE038",
@@ -4211,7 +4211,7 @@
       "ref": "CE048",
       "designation": "SAVON 5  LITRES",
       "prix": 90.0,
-      "stock": 10
+      "stock": 5
     },
     {
       "ref": "CE049",
@@ -4247,7 +4247,7 @@
       "ref": "CE082",
       "designation": "postite couleur",
       "prix": 15.0,
-      "stock": 19
+      "stock": 7
     },
     {
       "ref": "CE314A",
@@ -4289,7 +4289,7 @@
       "ref": "CEC004",
       "designation": "Agrafeuse pince 24/6 Express Office Xo-755",
       "prix": 150.0,
-      "stock": 0
+      "stock": 2
     },
     {
       "ref": "CEC016",
@@ -4307,7 +4307,7 @@
       "ref": "CEC027",
       "designation": "Chemise bull",
       "prix": 45.0,
-      "stock": 0
+      "stock": 5
     },
     {
       "ref": "CEC041",
@@ -4363,26 +4363,26 @@
       "ref": "CEC107",
       "designation": "Toner HP 05A Black Original LaserJet CE505A",
       "prix": 1385.0,
-      "stock": -4,
+      "stock": 1,
       "image": "images/produits/cec107.webp"
     },
     {
       "ref": "CEC111",
       "designation": "Toner HP 26A Black Original LaserJet CF226A",
       "prix": 1750.0,
-      "stock": 0
+      "stock": 9
     },
     {
       "ref": "CEC112",
       "designation": "Toner Original LaserJe 410 A / 207A/ 415A/ 203A B/Y/M/C",
       "prix": 1750.0,
-      "stock": 4
+      "stock": 13
     },
     {
       "ref": "CEC114",
       "designation": "Transparent pour Spiral  100 P",
       "prix": 80.0,
-      "stock": 3
+      "stock": -2
     },
     {
       "ref": "CEC-4S",
@@ -6510,7 +6510,7 @@
       "ref": "DR313",
       "designation": "Drum Konica Minolta DR313 CMY Konica",
       "prix": 1300.0,
-      "stock": -2
+      "stock": -1
     },
     {
       "ref": "DR512",
@@ -10017,7 +10017,7 @@
       "ref": "LAV-5L",
       "designation": "NETTOYANT SOL LAVANDE 5L",
       "prix": 23.0,
-      "stock": 0
+      "stock": 10
     },
     {
       "ref": "LAV-MAR",
@@ -11085,7 +11085,7 @@
       "ref": "NAV80G",
       "designation": "RAMETTE DE PAPIER NAVIGATOR - A4 - 80G",
       "prix": 60.0,
-      "stock": 28,
+      "stock": -22,
       "image": "images/produits/nav80g.webp"
     },
     {
@@ -13587,7 +13587,7 @@
       "ref": "S-5L-L",
       "designation": "SANI DESINFECTANT LAVANDE 5L",
       "prix": 45.0,
-      "stock": 9
+      "stock": 19
     },
     {
       "ref": "S621B",
@@ -14200,7 +14200,7 @@
       "ref": "SMART-A4",
       "designation": "RAMETTE PAPIER SMART A4 80G",
       "prix": 50.0,
-      "stock": 10
+      "stock": -90
     },
     {
       "ref": "SMV-001",
@@ -14781,7 +14781,7 @@
       "ref": "TA-033",
       "designation": "TROMBONNES EN ACIER  33mm 10 PIECES",
       "prix": 7.0,
-      "stock": 13
+      "stock": -7
     },
     {
       "ref": "TA-321",
